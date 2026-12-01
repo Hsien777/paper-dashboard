@@ -1,0 +1,639 @@
+{
+  "generated_at_taipei": "2026-12-01 22:01",
+  "timezone": "Asia/Taipei",
+  "disclaimer": "模擬盤，非真實資金",
+  "systems": [
+    {
+      "id": "tw",
+      "name": "台股模擬部門",
+      "currency": "TWD",
+      "nav": 1000000,
+      "cash": 1000000,
+      "daily_pnl": 0,
+      "cumulative_pnl": 0,
+      "starting_nav": 1000000,
+      "position_count": 0,
+      "status": "空手",
+      "updated_at_taipei": "2026-12-01 16:52",
+      "as_of_date": "2026-12-01",
+      "max_drawdown_pct": "0.0000",
+      "today_fills_count": 0,
+      "gate": {
+        "blocked": true,
+        "label": "BUY 閘門 fail-closed",
+        "detail": "0 筆委託，BUY 閘門（B1／B2／B3／G9／G10／D4／D6／容量／漲跌停）不適用；BUY 閘門依 〔識別資訊省略〕 仍 fail-closed。正式成交引擎仍未啟用（FREEZE_ANCHOR_SOURCE 未接）；本日不涉及成交。等待公開錨點可取回"
+      },
+      "positions": [],
+      "fills": [],
+      "nav_series": [
+        {
+          "t": "2026-11-06",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-09",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-10",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-11",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-12",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-13",
+          "nav": null
+        },
+        {
+          "t": "2026-11-16",
+          "nav": null
+        },
+        {
+          "t": "2026-11-17",
+          "nav": null
+        },
+        {
+          "t": "2026-11-18",
+          "nav": null
+        },
+        {
+          "t": "2026-11-19",
+          "nav": null
+        },
+        {
+          "t": "2026-11-20",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-23",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-24",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-25",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-26",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-27",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-11-30",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-12-01",
+          "nav": 1000000
+        }
+      ],
+      "decisions": [
+        {
+          "date": "2026-12-02",
+          "action": "HOLD",
+          "reason": "傾向 12/02 HOLD 全現金。目前沒有「可買」標的；閘門未關，即使條件全中最多也只到「可買但閘門未關」。",
+          "formal": false
+        },
+        {
+          "date": "2026-12-01",
+          "action": "HOLD",
+          "reason": "全現金 HOLD。條件 c 通過的四檔（1229/1476/3023/2540）全部卡在部位規則：1229、2540 容量不足（≤1 張或 <1 張，達不到 10% NAV 下限），1476、3023 一張即超過 15% NAV；皆無新的官方日期催化（條件 a）。2413 c3 未過且新列注意股。無任何候選同時滿足 a、c、容量與部位範圍。另 BUY 閘門依 〔識別資訊省略〕 仍由風控 fail-closed。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-30",
+          "action": "HOLD",
+          "reason": "全現金續持（第 4 個交易日 HOLD）。唯一的重點候選 2413 環科在 11/30 同日官方序列下 MA20(t) 47.4175 < MA20(t-5) 48.7425，未過 v1.5 的趨勢條件 c；11/27 盤後的初判只驗到 t-1，今早補驗 t-5 後判定不成立。其餘 8 檔在 11/27 序列下都在下彎的 MA20 之下，或屬於 F8／D6 情形。不為下單放寬策略。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-27",
+          "action": "HOLD",
+          "reason": "全現金續持（連三交易日 HOLD：11/25、11/26、11/27）。八檔候選中，5 檔完整同日 G10 序列全數不符 v1.5 條件 c（收盤低於下彎 MA20，數值見逐檔）；另 3 檔（1802、3029 跨日補取不符 G10 同日規則；2453 受 F8 限制）為不可買—無法驗證。產業研究員昨盤後另篩 7 檔營收加速標的亦全數收盤 < MA20 且下彎。隔夜 8 檔無新重訊，1802 新增列 TWSE 注意股。不為下單放寬策略。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-26",
+          "action": "HOLD",
+          "reason": "全現金續持。八檔 v1.5 條件 c 全數不成立（收盤低於 MA20 且 MA20 對 t-1、t-5 皆下彎，數值見逐檔），2453 另 G10 無法驗證；條件 a 雖有 5 檔月營收年增加速，但屬 11/10 前後舊資訊、趨勢條件不支持。不為下單放寬策略。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-25",
+          "action": "HOLD",
+          "reason": "全現金續持。規則上 BUY 閘門已依 AMD-002/003/004 開啟，六檔 B1/B2/D6 均通過，但：(1) 六檔皆無官方確認日期催化，STRATEGY v1.5 進場條件不成立；(2) 2453、8213 G10 不成立；(3) 隔夜反證：TX 夜盤 −4.57%（TAIFEX 官方），費半、Nasdaq、台積電 ADR 回落（報導）；三大法人 11/24 合計賣超約 1,216.5 億（BFI82U 官方修正）。不為下單放寬策略。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-24 09:00 開盤",
+          "action": "HOLD",
+          "reason": "全現金續持。(1) BUY 閘門未開，依 〔識別資訊省略〕 風控 fail-closed，BUY 必遭拒；(2) 六檔皆無官方日期催化劑，條件 a 不成立；(3) 11/23 單日反彈但三大法人仍合計賣超 521.04 億元（官方修正值），無已證實止跌。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-23 09:00 開盤",
+          "action": "HOLD",
+          "reason": "全現金續持。(1) 成交閘門未驗收，BUY 必遭拒；(2) 六檔皆無官方日期催化劑，條件 a 不成立；(3) 11/20 加權 −6.23%，台指期夜盤官方 −5.25%（33,919），美股/費半隔夜大跌（報導），無已證實止跌證據，空手守法。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-20 09:00 開盤",
+          "action": "HOLD",
+          "reason": "全現金續持。理由：(1) 成交閘門未驗收，任何 BUY 依 cycle d 必遭拒；(2) 六檔候選皆無官方日期催化劑，條件 a 不成立；(3) 11/19 加權 −4.40%、下跌 993 檔、跌停 128 檔（研究員已證實），屬高風險環境，空手為正確守法。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-13",
+          "action": "HOLD",
+          "reason": "全現金續持。無任一候選同時滿足 v1.5 a/b/c/d 且可排除最強反方；且成交閘門未驗收，BUY 必被拒。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-12",
+          "action": "HOLD",
+          "reason": "全現金維持不動。5 檔候選無一同時滿足 v1.5 四項買入條件（a 日期化催化、b 身分產業狀態、c 趨勢含企業行動、d 流動性）且最強反方可排除。另成交入口／引擎閘門未關，任何 BUY 都會被拒；依 F6 最嚴讀法，不送任何不完整的 BUY。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-11",
+          "action": "HOLD",
+          "reason": "全現金維持不動。兩檔觀察候選都未同時滿足 v1.5 四項買入條件：2344 趨勢不成立；1802 缺已驗收的日期化催化、企業行動核對未完整驗收、最強反方無法排除。另風控成交入口／引擎閘門未關閉，任何 BUY 都會被拒或轉 HOLD。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-10",
+          "action": "HOLD",
+          "reason": "11/10 開盤不下任何單，維持全現金。兩檔候選均未同時滿足策略 v1.0 四項買入條件，且執行面證據未齊。",
+          "formal": true
+        },
+        {
+          "date": "2026-11-10",
+          "action": "HOLD",
+          "reason": "11/10 開盤 0 筆訂單，維持全現金。兩檔候選都不符合策略條件 c（收盤高於 20 日均價且均價不下彎）。",
+          "formal": true
+        }
+      ],
+      "exclusions": [
+        {
+          "symbol": "1229",
+          "name": "聯華",
+          "reason": "容量不足以達部位下限；且無新催化、c2 僅 +0.01、累計 YoY −3.69%、11/30 大盤 +4.61% 時收平盤",
+          "verdict": "容量低於 10% 下限"
+        },
+        {
+          "symbol": "1476",
+          "name": "儒鴻",
+          "reason": "一張 NT$376,000 > 15% NAV 上限；催化僅法人觀點；另 11/30 成交量 STOCK_DAY 2,720,008 vs MI_INDEX 1,963,008 不一致（原因未查證）",
+          "verdict": "一張 >15% NAV"
+        },
+        {
+          "symbol": "3023",
+          "name": "信邦",
+          "reason": "一張 NT$270,500 > 15% NAV；無新官方催化（12/09 法說邀請不算 a）",
+          "verdict": "一張 >15% NAV"
+        },
+        {
+          "symbol": "2413",
+          "name": "環科",
+          "reason": "c3 未過；11/30 列入注意股（第十、十三款）；連兩日漲停，收盤高於 MA20 約 24%，不追",
+          "verdict": null
+        },
+        {
+          "symbol": "2540",
+          "name": "愛山林",
+          "reason": "11/30 量 656,145 股 ×0.1% = 656 股 < 1 張",
+          "verdict": "多重（容量 <1 張；容量低於 10% 下限）"
+        },
+        {
+          "symbol": "3708",
+          "name": null,
+          "reason": "D6：12/01 減資基準日（公司 11/25 自述）；停止／恢復買賣官方表列 SOURCE_PENDING",
+          "verdict": null
+        },
+        {
+          "symbol": "9933",
+          "name": null,
+          "reason": "D6：減資變更登記（11/30 16:49），沿用 PRELIM",
+          "verdict": null
+        },
+        {
+          "symbol": "2027",
+          "name": null,
+          "reason": "來源 307，沿用 PRELIM，本輪未重查",
+          "verdict": null
+        },
+        {
+          "symbol": "8213",
+          "name": null,
+          "reason": "來源 307，沿用 PRELIM，本輪未重查",
+          "verdict": null
+        },
+        {
+          "symbol": "2453",
+          "name": null,
+          "reason": "F8 未解除",
+          "verdict": null
+        },
+        {
+          "symbol": "2504",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "3305",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "2313",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "2316",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "2049",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "2395",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "9939",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "1802",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "2332",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "2344",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        },
+        {
+          "symbol": "3029",
+          "name": null,
+          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "動能壓縮破壞 S2.0",
+      "formal_name": "動能壓縮破壞 S2.0 4h 前向模擬（paper）",
+      "currency": "USD",
+      "nav": 10000,
+      "starting_nav": 10000,
+      "position_count": 0,
+      "daily_pnl": 0,
+      "cumulative_pnl": 0,
+      "status": "空手",
+      "as_of_date": "2026-12-01",
+      "updated_at_taipei": "2026-12-01 20:33",
+      "drawdown_pct": 0,
+      "max_drawdown_pct": 0,
+      "today_fills_count": 0,
+      "gate": {
+        "blocked": false,
+        "label": "掃描正常，目前沒有卡關",
+        "detail": null
+      },
+      "positions": [],
+      "fills": [],
+      "nav_series": [
+        {
+          "t": "2026-11-29 16:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-29 20:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 00:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 04:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 08:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 12:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 16:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 20:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-01 00:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-01 04:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-01 08:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-01 12:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-01 16:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-01 20:00",
+          "nav": 10000
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "name": "高頻組合 v2",
+      "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
+      "currency": "USD",
+      "nav": 10003.0284,
+      "starting_nav": 10000,
+      "position_count": 4,
+      "daily_pnl": 0.847,
+      "cumulative_pnl": 3.0284,
+      "status": "持倉中",
+      "as_of_date": "2026-12-01",
+      "updated_at_taipei": "2026-12-01 20:24",
+      "drawdown_pct": 0.0071,
+      "max_drawdown_pct": 0.0764,
+      "today_fills_count": 0,
+      "gate": {
+        "blocked": false,
+        "label": "掃描正常，目前沒有卡關",
+        "detail": null
+      },
+      "positions": [
+        {
+          "symbol": "HYPE",
+          "side": "多",
+          "qty": null,
+          "cost": 65.858,
+          "price": null,
+          "unrealized": null,
+          "stop": 50.01464676,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "XMR",
+          "side": "空",
+          "qty": null,
+          "cost": 407.23,
+          "price": null,
+          "unrealized": null,
+          "stop": 541.98342536,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "TRUMP",
+          "side": "空",
+          "qty": null,
+          "cost": 0.71,
+          "price": null,
+          "unrealized": null,
+          "stop": 0.99346807,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "LTC",
+          "side": "多",
+          "qty": null,
+          "cost": 43.64,
+          "price": null,
+          "unrealized": null,
+          "stop": 35.78711688,
+          "take": null,
+          "risk_pct": 0.25
+        }
+      ],
+      "fills": [
+        {
+          "time_taipei": "2026-11-30 08:00:00",
+          "symbol": "HYPE",
+          "side": "買",
+          "price": 65.858,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-11-30 08:00:00",
+          "symbol": "XMR",
+          "side": "賣",
+          "price": 407.23,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-11-30 08:00:00",
+          "symbol": "TRUMP",
+          "side": "賣",
+          "price": 0.71,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-11-30 08:00:00",
+          "symbol": "LTC",
+          "side": "買",
+          "price": 43.64,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        }
+      ],
+      "nav_series": [
+        {
+          "t": "2026-11-29 20:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 00:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 04:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 08:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-11-30 12:00",
+          "nav": 10003.7379
+        },
+        {
+          "t": "2026-11-30 16:00",
+          "nav": 10000.5089
+        },
+        {
+          "t": "2026-11-30 20:00",
+          "nav": 10002.1814
+        },
+        {
+          "t": "2026-12-01 00:00",
+          "nav": 10002.2403
+        },
+        {
+          "t": "2026-12-01 04:00",
+          "nav": 9996.0911
+        },
+        {
+          "t": "2026-12-01 08:00",
+          "nav": 10003.738
+        },
+        {
+          "t": "2026-12-01 12:00",
+          "nav": 10002.2089
+        },
+        {
+          "t": "2026-12-01 16:00",
+          "nav": 10001.3759
+        },
+        {
+          "t": "2026-12-01 20:00",
+          "nav": 10003.0284
+        }
+      ]
+    }
+  ],
+  "benchmark": {
+    "name": "加權指數",
+    "base_date": "2026-11-06",
+    "base_close": 39701.64,
+    "series": [
+      {
+        "t": "2026-11-06",
+        "close": 39701.64
+      },
+      {
+        "t": "2026-11-09",
+        "close": 41661.7
+      },
+      {
+        "t": "2026-11-10",
+        "close": 42711.92
+      },
+      {
+        "t": "2026-11-11",
+        "close": 44257.15
+      },
+      {
+        "t": "2026-11-12",
+        "close": 43091.87
+      },
+      {
+        "t": "2026-11-13",
+        "close": 43675.12
+      },
+      {
+        "t": "2026-11-16",
+        "close": 41040.08
+      },
+      {
+        "t": "2026-11-17",
+        "close": 40092.11
+      },
+      {
+        "t": "2026-11-18",
+        "close": 40194.91
+      },
+      {
+        "t": "2026-11-19",
+        "close": 38426.89
+      },
+      {
+        "t": "2026-11-20",
+        "close": 36033.29
+      },
+      {
+        "t": "2026-11-23",
+        "close": 36811.89
+      },
+      {
+        "t": "2026-11-24",
+        "close": 40122.35
+      },
+      {
+        "t": "2026-11-25",
+        "close": 38195.43
+      },
+      {
+        "t": "2026-11-26",
+        "close": 39151.81
+      },
+      {
+        "t": "2026-11-27",
+        "close": 39308.08
+      },
+      {
+        "t": "2026-11-30",
+        "close": 41119.55
+      },
+      {
+        "t": "2026-12-01",
+        "close": 41540.04
+      }
+    ]
+  }
+}

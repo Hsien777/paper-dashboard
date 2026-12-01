@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>模擬盤公開看板</title>
+  <link rel="stylesheet" href="./css/dashboard.css">
+  <script defer src="./js/dashboard.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell header-content">
+      <div>
+        <h1>模擬盤公開看板</h1>
+        <p class="disclaimer">模擬盤，非真實資金</p>
+      </div>
+      <p id="generated" class="generated"></p>
+    </div>
+  </header>
+  <main class="shell">
+    <p id="load-state" role="status">正在載入看板資料…</p>
+    <nav id="tabs" aria-label="看板分頁" hidden></nav>
+    <div id="content"></div>
+    <noscript>請啟用 JavaScript 以顯示看板資料。</noscript>
+  </main>
+</body>
+</html>
