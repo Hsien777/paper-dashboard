@@ -27,17 +27,19 @@ h3 { font-size: 1rem; }
 .disclaimer, .generated { color: #d1e4e9; font-size: .9rem; margin-top: .35rem; }
 main { padding-bottom: 3rem; }
 #load-state { margin-top: 1.25rem; }
-#tabs { display: flex; flex-wrap: wrap; gap: .45rem; padding: 1.25rem 0; }
+#tabs, .chart-switch { display: flex; flex-wrap: wrap; gap: .45rem; }
+#tabs { padding: 1.25rem 0; }
+.chart-switch { margin-top: .85rem; }
 button { font: inherit; cursor: pointer; }
 button:focus-visible, [tabindex]:focus-visible { outline: 3px solid #2582a4; outline-offset: 3px; }
-#tabs button {
+:is(#tabs, .chart-switch) button {
   border: 1px solid var(--border);
   border-radius: .55rem;
   padding: .55rem .85rem;
   background: white;
   color: inherit;
 }
-#tabs button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: white; }
+:is(#tabs, .chart-switch) button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: white; }
 .cards, .highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .panel { min-width: 0; padding: 1.2rem; background: white; border: 1px solid var(--border); border-radius: .8rem; }
 .stack { display: grid; gap: 1rem; }
@@ -71,7 +73,7 @@ table { width: 100%; border-collapse: collapse; text-align: left; font-size: .91
 th, td { padding: .65rem .7rem; border-bottom: 1px solid var(--border); vertical-align: top; }
 th { background: #edf3f6; white-space: nowrap; }
 td { line-height: 1.5; }
-td.numeric, td.timestamp { white-space: nowrap; }
+td.numeric, td.timestamp, td.nowrap { white-space: nowrap; }
 td.numeric { text-align: right; }
 tbody tr:last-child td { border-bottom: 0; }
 th button { border: 0; color: inherit; background: transparent; padding: 0; font-weight: 700; }

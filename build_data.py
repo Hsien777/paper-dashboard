@@ -21,11 +21,13 @@ PRIVATE = re.compile(
     r"|\b(?:token|api[_ -]?key|authorization)\s*[:=]\s*(?:Bearer\s+)?[^\s,，；）]+",
     re.IGNORECASE,
 )
+AMD_ID = re.compile(r"AMD-\d{4}-\d{2}-\d{2}-\d{3}", re.IGNORECASE)
 
 
 def public(value):
     if isinstance(value, str):
-        return PRIVATE.sub("〔識別資訊省略〕", value)
+        return PRIVATE.sub(lambda match: match[0] if AMD_ID.fullmatch(match[0])
+                           else "〔識別資訊省略〕", value)
     if isinstance(value, list):
         return [public(item) for item in value]
     if isinstance(value, dict):
@@ -207,7 +209,7 @@ def tw_fill(event):
     }
 
 
-def build_tw(root):
+def build_tw(root, cached=None):
     snapshot_path = latest(dated(root, "snapshots", r"(\d{4}-\d{2}-\d{2})(?:\.r(\d+))?\.json"))
     snapshot = read_json(snapshot_path)
     decision_files = dated(root, "decisions", r"TW-PAPER-(\d{4}-\d{2}-\d{2})-HEAD-001\.json")
@@ -239,8 +241,10 @@ def build_tw(root):
             for row in (candidates if candidates is not None else structural)
             if row.get("verdict") or row.get("tradable_class") != "可買"
         ]
-    score_path = latest(dated(root, "eval", r"SCORECARD-(\d{4}-\d{2}-\d{2})\.json"))
-    nav_report = scorecard_fields(score_path).get("nav_vs_taiex") or {}
+    nav_report = {}
+    if cached is None:
+        score_path = latest(dated(root, "eval", r"SCORECARD-(\d{4}-\d{2}-\d{2})\.json"))
+        nav_report = scorecard_fields(score_path).get("nav_vs_taiex") or {}
     rows = nav_report.get("rows")
     ledger_path = root / "ledger/events.jsonl"
     ledger = read_rows(ledger_path)
@@ -269,6 +273,11 @@ def build_tw(root):
         "base_close": number(nav_report.get("taiex_base")),
         "series": [{"t": row.get("date"), "close": number(row.get("taiex_close"))} for row in rows] if rows is not None else None,
     }
+    if cached is not None:
+        previous = next(item for item in cached["systems"] if item["id"] == "tw")
+        for key in ("max_drawdown_pct", "nav_series"):
+            system[key] = previous.get(key)
+        benchmark = cached["benchmark"]
     return system, benchmark
 
 
@@ -413,7 +422,8 @@ def main():
     tw_root = Path(os.environ.get("TW_PAPER_ROOT", "/workspace/tw-paper-dept"))
     s2_root = Path(os.environ.get("S2_PAPER_ROOT", "/workspace/crypto-dept/forward-test"))
     v2_root = Path(os.environ.get("V2_PAPER_ROOT", "/workspace/crypto-dept/forward-test-v2"))
-    tw, benchmark = build_tw(tw_root)
+    cached = read_json(OUTPUT) if os.environ.get("REUSE_SCORECARD") == "1" else None
+    tw, benchmark = build_tw(tw_root, cached)
     dashboard = {
         "generated_at_taipei": datetime.now(TAIPEI).strftime("%Y-%m-%d %H:%M"),
         "timezone": "Asia/Taipei", "disclaimer": "模擬盤，非真實資金",

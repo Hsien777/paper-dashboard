@@ -7,6 +7,7 @@ const colors = { tw: "#006e65", s2: "#315bc3", v2: "#8b3f90", benchmark: "#596c7
 const units = { TWD: "元", USD: "美元", R: "R" };
 const missing = "資料缺";
 const numberFormat = new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 20 });
+const fixedTwo = new Intl.NumberFormat("zh-TW", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const collator = new Intl.Collator("zh-TW", { numeric: true });
 
 function element(tag, value, className) {
@@ -16,17 +17,17 @@ function element(tag, value, className) {
   return node;
 }
 
-function number(value, suffix = "", signed = false) {
+function number(value, suffix = "", signed = false, formatter = numberFormat) {
   if (!Number.isFinite(value)) return missing;
-  return (signed && value > 0 ? "+" : "") + numberFormat.format(value) + suffix;
+  return (signed && value > 0 ? "+" : "") + formatter.format(value) + suffix;
 }
 
-function money(value, currency, signed = false) {
-  return number(value, units[currency] ? " " + units[currency] : "", signed);
+function money(value, currency, signed = false, formatter) {
+  return number(value, units[currency] ? " " + units[currency] : "", signed, formatter);
 }
 
-function percent(value) {
-  return value == null ? missing : value + "%";
+function percent(value, formatter) {
+  return formatter ? number(value, "%", false, formatter) : value == null ? missing : value + "%";
 }
 
 function panel(title) {
@@ -46,10 +47,11 @@ function card(system) {
   const state = system.status === "持倉中" ? " active" : system.status === "暫停" ? " paused" : "";
   head.append(element("h2", system.name), element("span", system.status, "status" + state));
   const metrics = element("dl", undefined, "metrics");
+  const formatter = system.id === "v2" ? fixedTwo : undefined;
   const results = [
-    ["淨值", money(system.nav, system.currency)],
-    ["今日盈虧", money(system.daily_pnl, system.currency, true), system.daily_pnl],
-    ["累計盈虧", money(system.cumulative_pnl, system.currency, true), system.cumulative_pnl],
+    ["淨值", money(system.nav, system.currency, false, formatter)],
+    ["今日盈虧", money(system.daily_pnl, system.currency, true, formatter), system.daily_pnl],
+    ["累計盈虧", money(system.cumulative_pnl, system.currency, true, formatter), system.cumulative_pnl],
     ["持倉數", number(system.position_count, " 筆")],
     ["資料日期", system.as_of_date],
   ];
@@ -87,9 +89,11 @@ function timestamp(value) {
 const axisDate = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", month: "numeric", day: "numeric" });
 const axisTime = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", month: "numeric", day: "numeric",
   hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
-const axisNumber = new Intl.NumberFormat("zh-TW", { maximumSignificantDigits: 10 });
+const axisNumber = new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 1 });
 
-function renderChart(section, series, label, showTime = false) {
+const axisMoney = new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 2 });
+
+function renderChart(section, series, label, { showTime = false, monetary = false } = {}) {
   const legend = element("ul", undefined, "legend");
   for (const line of series) {
     const item = element("li");
@@ -125,11 +129,16 @@ function renderChart(section, series, label, showTime = false) {
   const x = time => start === end ? (left + right) / 2 : left + (time - start) / (end - start) * (right - left);
   const y = value => top + (max - value) / (max - min) * (bottom - top);
   const svg = svgElement("svg", { viewBox: "0 0 " + width + " " + height, role: "img", "aria-label": label });
+  const tickFormat = monetary ? axisMoney : axisNumber;
+  const tickLabels = new Set();
   for (let i = 0; i <= 4; i++) {
     const value = min + (max - min) * i / 4;
+    const tick = tickFormat.format(value);
+    if (tickLabels.has(tick)) continue;
+    tickLabels.add(tick);
     const position = y(value);
     svg.append(svgElement("line", { x1: left, x2: right, y1: position, y2: position, class: "chart-grid" }),
-      svgElement("text", { x: left - 9, y: position + 4, "text-anchor": "end", class: "chart-text" }, axisNumber.format(value)));
+      svgElement("text", { x: left - 9, y: position + 4, "text-anchor": "end", class: "chart-text" }, tick));
   }
   const dateFormat = showTime ? axisTime : axisDate;
   const divisions = start === end ? 0 : 5;
@@ -186,8 +195,29 @@ function overview(data) {
   }));
   series.push({ id: "benchmark", name: data.benchmark.name,
     rows: normalized(data.benchmark.series, "close"), dashed: true });
-  renderChart(chart, series, "三個模擬盤與加權指數的正規化淨值曲線");
-  chart.append(element("p", "以期間起點為 100；虛線為加權指數", "secondary"));
+  const comparisons = [
+    { name: "台股 vs 加權", ids: ["tw", "benchmark"], note: "以期間起點為 100；虛線為加權指數" },
+    { name: "S2.0 vs v2", ids: ["s2", "v2"], note: "以期間起點為 100", showTime: true },
+  ];
+  const controls = element("div", undefined, "chart-switch");
+  controls.setAttribute("role", "group");
+  controls.setAttribute("aria-label", "選擇比較圖");
+  const plot = element("div");
+  function chooseComparison(comparison, button) {
+    for (const control of controls.children) control.setAttribute("aria-pressed", String(control === button));
+    plot.replaceChildren();
+    renderChart(plot, series.filter(line => comparison.ids.includes(line.id)), comparison.name,
+      { showTime: comparison.showTime });
+    plot.append(element("p", comparison.note, "secondary"));
+  }
+  for (const comparison of comparisons) {
+    const button = element("button", comparison.name);
+    button.type = "button";
+    button.addEventListener("click", () => chooseComparison(comparison, button));
+    controls.append(button);
+  }
+  chart.append(controls, plot);
+  chooseComparison(comparisons[0], controls.firstChild);
   const highlights = panel("今日重點與卡關狀態");
   const grid = element("div", undefined, "highlights");
   for (const system of data.systems) {
@@ -268,15 +298,16 @@ function table(section, rows, columns, empty, sortable = false) {
 function detail(system) {
   const stack = element("div", undefined, "stack");
   const summary = card(system);
+  const formatter = system.id === "v2" ? fixedTwo : undefined;
   if (system.id === "v2" && system.formal_name) summary.append(element("p", system.formal_name, "secondary"));
 
   const holdings = panel("持倉");
   const priceColumn = (label, key) => ({ label, key, className: "numeric",
-    format: row => money(row[key], system.currency, key === "unrealized") });
+    format: row => money(row[key], system.currency, key === "unrealized", formatter) });
   table(holdings, system.positions, [
     { label: "標的", key: "symbol" }, { label: "方向", key: "side" },
     { label: "數量", key: "qty", className: "numeric", format: row => {
-      if (row.risk_pct != null) return "風險 " + percent(row.risk_pct);
+      if (row.risk_pct != null) return "風險 " + percent(row.risk_pct, formatter);
       return system.currency === "USD" ? "1 筆" : number(row.qty, " 股");
     } },
     priceColumn("成本", "cost"), priceColumn("現價", "price"), priceColumn("未實現盈虧", "unrealized"),
@@ -292,7 +323,7 @@ function detail(system) {
     { label: "標的", key: "symbol" }, { label: "買／賣", key: "side" },
     priceColumn("價格", "price"),
     { label: "已實現盈虧", key: "realized", className: "numeric",
-      format: row => money(row.realized, row.realized_unit, true) },
+      format: row => money(row.realized, row.realized_unit, true, formatter) },
   ];
   if (system.currency === "USD") fillColumns.splice(3, 0, { label: "事件", key: "kind" });
   table(fills, system.fills, fillColumns, "目前無成交", true);
@@ -300,16 +331,16 @@ function detail(system) {
   const chart = panel("淨值曲線");
   renderChart(chart, [{ id: system.id, name: system.name,
     rows: system.nav_series?.map(row => ({ t: row.t, value: row.nav })) ?? [] }],
-  system.name + "的淨值曲線", system.currency === "USD");
+  system.name + "的淨值曲線", { showTime: system.currency === "USD", monetary: true });
   chart.append(element("p", "原幣單位 " + units[system.currency] + "　｜　最大回撤 " +
-    percent(system.max_drawdown_pct), "secondary"));
+    percent(system.max_drawdown_pct, formatter), "secondary"));
   stack.append(summary, holdings, fills, chart);
 
   if (system.id === "tw") {
     const decisions = panel("每日決策");
     table(decisions, system.decisions, [
       { label: "日期", key: "date", className: "timestamp" }, { label: "行動", key: "action" },
-      { label: "類別", format: row => row.formal ? "正式" : "非正式" },
+      { label: "類別", className: "nowrap", format: row => row.formal ? "正式" : "非正式" },
       { label: "理由", key: "reason" },
     ], "目前無決策");
     const exclusions = panel("候選排除原因");
