@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-01 22:05",
+  "generated_at_taipei": "2026-12-02 07:24",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -21,7 +21,7 @@
       "gate": {
         "blocked": true,
         "label": "BUY 閘門 fail-closed",
-        "detail": "0 筆委託，BUY 閘門（B1／B2／B3／G9／G10／D4／D6／容量／漲跌停）不適用；BUY 閘門依 〔識別資訊省略〕 仍 fail-closed。正式成交引擎仍未啟用（FREEZE_ANCHOR_SOURCE 未接）；本日不涉及成交。等待公開錨點可取回"
+        "detail": "0 筆委託，BUY 閘門不適用；BUY 閘門依 AMD-2026-11-23-001 仍 fail-closed（r15g/P9 今日 15:00 交付、尚未驗收）。正式成交引擎仍未啟用（FREEZE_ANCHOR_SOURCE 未接）；本日不涉及成交"
       },
       "positions": [],
       "fills": [],
@@ -103,13 +103,13 @@
         {
           "date": "2026-12-02",
           "action": "HOLD",
-          "reason": "傾向 12/02 HOLD 全現金。目前沒有「可買」標的；閘門未關，即使條件全中最多也只到「可買但閘門未關」。",
-          "formal": false
+          "reason": "全現金 HOLD。唯一同時具 a（10 月 YoY 加速）、c 通過且容量足夠的上市候選 2413，最強反方論點（注意股可能轉處置、當沖 81.27%、融資增加追價）無法在決策時點排除，且全額交割未核實，依核心第 3 條不買。6108 c 通過但 12/10 減資停止買賣落在 D..D+15 窗口（第 4 條／D6）。1229/1476/3023/2540 卡在容量或部位上限或 c。其餘候選 c 未過、無 a 催化、或無法驗證。另 BUY 閘門依 AMD-2026-11-23-001 仍 fail-closed（r15g/P9 未交付驗收），即使候選成立也不會成交。",
+          "formal": true
         },
         {
           "date": "2026-12-01",
           "action": "HOLD",
-          "reason": "全現金 HOLD。條件 c 通過的四檔（1229/1476/3023/2540）全部卡在部位規則：1229、2540 容量不足（≤1 張或 <1 張，達不到 10% NAV 下限），1476、3023 一張即超過 15% NAV；皆無新的官方日期催化（條件 a）。2413 c3 未過且新列注意股。無任何候選同時滿足 a、c、容量與部位範圍。另 BUY 閘門依 〔識別資訊省略〕 仍由風控 fail-closed。",
+          "reason": "全現金 HOLD。條件 c 通過的四檔（1229/1476/3023/2540）全部卡在部位規則：1229、2540 容量不足（≤1 張或 <1 張，達不到 10% NAV 下限），1476、3023 一張即超過 15% NAV；皆無新的官方日期催化（條件 a）。2413 c3 未過且新列注意股。無任何候選同時滿足 a、c、容量與部位範圍。另 BUY 閘門依 AMD-2026-11-23-001 仍由風控 fail-closed。",
           "formal": true
         },
         {
@@ -139,7 +139,7 @@
         {
           "date": "2026-11-24 09:00 開盤",
           "action": "HOLD",
-          "reason": "全現金續持。(1) BUY 閘門未開，依 〔識別資訊省略〕 風控 fail-closed，BUY 必遭拒；(2) 六檔皆無官方日期催化劑，條件 a 不成立；(3) 11/23 單日反彈但三大法人仍合計賣超 521.04 億元（官方修正值），無已證實止跌。",
+          "reason": "全現金續持。(1) BUY 閘門未開，依 AMD-2026-11-23-001 風控 fail-closed，BUY 必遭拒；(2) 六檔皆無官方日期催化劑，條件 a 不成立；(3) 11/23 單日反彈但三大法人仍合計賣超 521.04 億元（官方修正值），無已證實止跌。",
           "formal": true
         },
         {
@@ -187,57 +187,57 @@
       ],
       "exclusions": [
         {
+          "symbol": "2413",
+          "name": "環科",
+          "reason": "核心第 3 條：最強反方論點（12/01 注意股第十三款、當沖 81.27%，可能轉處置＝策略退出條件的論點破壞；融資 5,031→6,497、融券 911→430 屬追價跡象〔研究員推論〕；12/02 注意公告開盤前 SOURCE_PENDING）在決策時點無法排除；另全額交割未核實。註：專員照錄 12/01 notice「累計次數」原值 1，與先前「累計 2 次」不同，兩者都不改變結論。即使排除，閘門未關最多只到『可買但閘門未關』。",
+          "verdict": null
+        },
+        {
+          "symbol": "6108",
+          "name": "競國",
+          "reason": "策略第 4 條／D6：TWTAVU 列 115/12/10 停止買賣、12/18 恢復（現金減資，換股率 0.70、每股退 3 元），在 D..D+15 窗口內；研究員已更正 r2 漏判",
+          "verdict": null
+        },
+        {
           "symbol": "1229",
           "name": "聯華",
-          "reason": "容量不足以達部位下限；且無新催化、c2 僅 +0.01、累計 YoY −3.69%、11/30 大盤 +4.61% 時收平盤",
-          "verdict": "容量低於 10% 下限"
+          "reason": "12/01 量 1,796,222 股×0.1% = 1 張 = NT$40,200 < 10% NAV 下限；隔夜 3 筆重訊（子公司人事、參與神達控股現增）不屬 a 類催化",
+          "verdict": null
         },
         {
           "symbol": "1476",
           "name": "儒鴻",
-          "reason": "一張 NT$376,000 > 15% NAV 上限；催化僅法人觀點；另 11/30 成交量 STOCK_DAY 2,720,008 vs MI_INDEX 1,963,008 不一致（原因未查證）",
-          "verdict": "一張 >15% NAV"
+          "reason": "一張 NT$387,000 > 15% NAV 上限；無新官方催化",
+          "verdict": null
         },
         {
           "symbol": "3023",
           "name": "信邦",
-          "reason": "一張 NT$270,500 > 15% NAV；無新官方催化（12/09 法說邀請不算 a）",
-          "verdict": "一張 >15% NAV"
-        },
-        {
-          "symbol": "2413",
-          "name": "環科",
-          "reason": "c3 未過；11/30 列入注意股（第十、十三款）；連兩日漲停，收盤高於 MA20 約 24%，不追",
+          "reason": "12/01 量 854,354 股×0.1% = 854 股 < 1 張；一張 NT$274,500 > 15% NAV",
           "verdict": null
         },
         {
           "symbol": "2540",
           "name": "愛山林",
-          "reason": "11/30 量 656,145 股 ×0.1% = 656 股 < 1 張",
-          "verdict": "多重（容量 <1 張；容量低於 10% 下限）"
-        },
-        {
-          "symbol": "3708",
-          "name": null,
-          "reason": "D6：12/01 減資基準日（公司 11/25 自述）；停止／恢復買賣官方表列 SOURCE_PENDING",
+          "reason": "c1 未過（收 44.70 < MA20 45.5925）；容量 419 股 < 1 張",
           "verdict": null
         },
         {
-          "symbol": "9933",
+          "symbol": "1301",
           "name": null,
-          "reason": "D6：減資變更登記（11/30 16:49），沿用 PRELIM",
+          "reason": "c1–c3 皆未過（專員 preopen cond_c）",
           "verdict": null
         },
         {
-          "symbol": "2027",
+          "symbol": "4906",
           "name": null,
-          "reason": "來源 307，沿用 PRELIM，本輪未重查",
+          "reason": "c2、c3 未過（專員 preopen cond_c）",
           "verdict": null
         },
         {
-          "symbol": "8213",
+          "symbol": "1101",
           "name": null,
-          "reason": "來源 307，沿用 PRELIM，本輪未重查",
+          "reason": "202611 STOCK_DAY 307，c 無法判定，不跨日拼接",
           "verdict": null
         },
         {
@@ -247,69 +247,117 @@
           "verdict": null
         },
         {
-          "symbol": "2504",
+          "symbol": "3708",
           "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "reason": "D6 減資（公司 11/25 自述 12/01 基準日）；官方停止／恢復買賣表列仍 SOURCE_PENDING（〔識別資訊省略〕）",
           "verdict": null
         },
         {
-          "symbol": "3305",
+          "symbol": "9933",
           "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
-          "verdict": null
-        },
-        {
-          "symbol": "2313",
-          "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
-          "verdict": null
-        },
-        {
-          "symbol": "2316",
-          "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
-          "verdict": null
-        },
-        {
-          "symbol": "2049",
-          "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
-          "verdict": null
-        },
-        {
-          "symbol": "2395",
-          "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
-          "verdict": null
-        },
-        {
-          "symbol": "9939",
-          "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "reason": "D6 減資變更登記，沿用前輪",
           "verdict": null
         },
         {
           "symbol": "1802",
           "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "reason": "c3 未過（t=12/01，專員 verifier-postclose-3）",
           "verdict": null
         },
         {
-          "symbol": "2332",
+          "symbol": "2367",
           "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "reason": "c3 未過（t=12/01，專員 verifier-postclose-3）",
           "verdict": null
         },
         {
-          "symbol": "2344",
+          "symbol": "5469",
           "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "reason": "c3 未過（t=12/01，專員 verifier-postclose-3）",
           "verdict": null
         },
         {
-          "symbol": "3029",
+          "symbol": "6112",
           "name": null,
-          "reason": "11/30 盤後專員核對條件 c 不成立（verifier-postclose／-2），本輪未重算",
+          "reason": "c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "2337",
+          "name": null,
+          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）；隔夜設備採購重訊不屬 a 類催化",
+          "verdict": null
+        },
+        {
+          "symbol": "6191",
+          "name": null,
+          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "2606",
+          "name": null,
+          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "2426",
+          "name": null,
+          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "1326",
+          "name": null,
+          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "6834",
+          "name": null,
+          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "4989",
+          "name": null,
+          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "1709",
+          "name": null,
+          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "2615",
+          "name": null,
+          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "2351",
+          "name": null,
+          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "2634",
+          "name": null,
+          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "verdict": null
+        },
+        {
+          "symbol": "其餘 68 檔上市新候選（研究員 r2 清單）",
+          "name": null,
+          "reason": "隔夜窗口官方 a 類催化 0 檔（研究員 preopen）；c 未計算",
+          "verdict": null
+        },
+        {
+          "symbol": "上櫃候選（含 c 通過的 5202、6150）",
+          "name": null,
+          "reason": "AMD-2026-11-23-001：MVP 驗收前白名單僅上市普通股，上櫃只作研究證據",
           "verdict": null
         }
       ]
