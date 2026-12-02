@@ -92,8 +92,10 @@ const axisTime = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", mon
 const axisNumber = new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 1 });
 
 const axisMoney = new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 2 });
+const adaptiveAxisFormats = [axisNumber, axisMoney,
+  new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 3 })];
 
-function renderChart(section, series, label, { showTime = false, monetary = false } = {}) {
+function renderChart(section, series, label, { showTime = false, monetary = false, adaptiveTicks = false } = {}) {
   const legend = element("ul", undefined, "legend");
   for (const line of series) {
     const item = element("li");
@@ -129,10 +131,16 @@ function renderChart(section, series, label, { showTime = false, monetary = fals
   const x = time => start === end ? (left + right) / 2 : left + (time - start) / (end - start) * (right - left);
   const y = value => top + (max - value) / (max - min) * (bottom - top);
   const svg = svgElement("svg", { viewBox: "0 0 " + width + " " + height, role: "img", "aria-label": label });
-  const tickFormat = monetary ? axisMoney : axisNumber;
+  const tickValues = Array.from({ length: 5 }, (_, i) => min + (max - min) * i / 4);
+  let tickFormat = monetary ? axisMoney : axisNumber;
+  if (adaptiveTicks) {
+    for (const formatter of adaptiveAxisFormats) {
+      tickFormat = formatter;
+      if (new Set(tickValues.map(value => formatter.format(value))).size === tickValues.length) break;
+    }
+  }
   const tickLabels = new Set();
-  for (let i = 0; i <= 4; i++) {
-    const value = min + (max - min) * i / 4;
+  for (const value of tickValues) {
     const tick = tickFormat.format(value);
     if (tickLabels.has(tick)) continue;
     tickLabels.add(tick);
@@ -197,7 +205,7 @@ function overview(data) {
     rows: normalized(data.benchmark.series, "close"), dashed: true });
   const comparisons = [
     { name: "台股 vs 加權", ids: ["tw", "benchmark"], note: "以期間起點為 100；虛線為加權指數" },
-    { name: "S2.0 vs v2", ids: ["s2", "v2"], note: "以期間起點為 100", showTime: true },
+    { name: "S2.0 vs v2", ids: ["s2", "v2"], note: "以期間起點為 100", showTime: true, adaptiveTicks: true },
   ];
   const controls = element("div", undefined, "chart-switch");
   controls.setAttribute("role", "group");
@@ -207,7 +215,7 @@ function overview(data) {
     for (const control of controls.children) control.setAttribute("aria-pressed", String(control === button));
     plot.replaceChildren();
     renderChart(plot, series.filter(line => comparison.ids.includes(line.id)), comparison.name,
-      { showTime: comparison.showTime });
+      { showTime: comparison.showTime, adaptiveTicks: comparison.adaptiveTicks });
     plot.append(element("p", comparison.note, "secondary"));
   }
   for (const comparison of comparisons) {
