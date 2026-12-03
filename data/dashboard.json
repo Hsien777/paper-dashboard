@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-03 20:22",
+  "generated_at_taipei": "2026-12-03 20:26",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -318,7 +318,7 @@
       "cumulative_pnl": 0,
       "status": "空手",
       "as_of_date": "2026-12-03",
-      "updated_at_taipei": "2026-12-03 16:34",
+      "updated_at_taipei": "2026-12-03 20:25",
       "drawdown_pct": 0,
       "max_drawdown_pct": 0,
       "today_fills_count": 0,
@@ -428,6 +428,10 @@
         },
         {
           "t": "2026-12-03 16:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-03 20:00",
           "nav": 10000
         }
       ]
