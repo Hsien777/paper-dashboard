@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-02 20:32",
+  "generated_at_taipei": "2026-12-03 08:24",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -21,7 +21,7 @@
       "gate": {
         "blocked": true,
         "label": "BUY 閘門 fail-closed",
-        "detail": "0 筆委託，BUY 閘門不適用；BUY 閘門依 AMD-2026-11-23-001 仍 fail-closed（r15g/P9 今日 15:00 交付、尚未驗收）。正式成交引擎仍未啟用（FREEZE_ANCHOR_SOURCE 未接）；本日不涉及成交"
+        "detail": "0 筆委託，BUY 閘門不適用；BUY 閘門依 AMD-2026-11-23-001 仍 fail-closed。現狀：r15g3 已由玄參通過為現行候選版；正式開關與 BUY 閘門維持關閉。正式成交引擎尚未作為正式開關啟用；本日不涉及成交"
       },
       "positions": [],
       "fills": [],
@@ -107,8 +107,8 @@
         {
           "date": "2026-12-03",
           "action": "HOLD",
-          "reason": "傾向 12/03 HOLD 全現金。目前沒有任何標的同時滿足 a、b、c、d；BUY 閘門維持 fail-closed，即使條件全中最多也只到「可買但閘門未關」。",
-          "formal": false
+          "reason": "全現金 HOLD。13 檔 c 通過者中唯一出現 a 類催化的是 3023（11 月 YoY 35.34% > 10 月 31.99%），但前收 278.50 一張即 27.85% NAV，超過 15% 部位上限，且 12/02 量 1,084,814 股容量僅 1 張，無合規股數。2413 的最強反方論點已由 12/02 晚間注意公告證實（第十三款、連續注意、高當沖），依核心第 3 條不買。其餘 c 通過者無 a 類、容量不足、D6 或創新板未驗證。另 BUY 閘門依 AMD-2026-11-23-001 仍 fail-closed。",
+          "formal": true
         },
         {
           "date": "2026-12-02",
@@ -197,177 +197,111 @@
       ],
       "exclusions": [
         {
+          "symbol": "3023",
+          "name": "信邦",
+          "reason": "部位上限：最小一張即超過 15% NAV，無合規股數；研究員反證：加速幅度有限、量能偏緊。即使合規，閘門未關最多『可買但閘門未關』。",
+          "verdict": null
+        },
+        {
           "symbol": "2413",
           "name": "環科",
-          "reason": "核心第 3 條：最強反方論點（12/01 注意股第十三款、當沖 81.27%，可能轉處置＝策略退出條件的論點破壞；融資 5,031→6,497、融券 911→430 屬追價跡象〔研究員推論〕；12/02 注意公告開盤前 SOURCE_PENDING）在決策時點無法排除；另全額交割未核實。註：專員照錄 12/01 notice「累計次數」原值 1，與先前「累計 2 次」不同，兩者都不改變結論。即使排除，閘門未關最多只到『可買但閘門未關』。",
-          "verdict": "未被結構排除"
+          "reason": "核心第 3 條：最強反方論點（連續注意、高當沖、可能轉處置）已由 12/02 晚間注意公告證實，無法排除；累計次數官方原值 1，不推算。",
+          "verdict": null
+        },
+        {
+          "symbol": "6614",
+          "name": "資拓宏宇",
+          "reason": "a 不成立；另新列注意屬反方論點。",
+          "verdict": null
+        },
+        {
+          "symbol": "2471",
+          "name": "資通",
+          "reason": "a 不成立。",
+          "verdict": null
+        },
+        {
+          "symbol": "3029",
+          "name": "零壹",
+          "reason": "a 不成立。",
+          "verdict": null
+        },
+        {
+          "symbol": "2254",
+          "name": "巨鎧精密-創",
+          "reason": "創新板白名單未裁定，嚴格處理。",
+          "verdict": null
         },
         {
           "symbol": "6108",
           "name": "競國",
-          "reason": "策略第 4 條／D6：TWTAVU 列 115/12/10 停止買賣、12/18 恢復（現金減資，換股率 0.70、每股退 3 元），在 D..D+15 窗口內；研究員已更正 r2 漏判",
+          "reason": "D6：公司行動落在 D..D+15。",
+          "verdict": null
+        },
+        {
+          "symbol": "9933",
+          "name": "中鼎",
+          "reason": "D6 沿用前輪。",
           "verdict": null
         },
         {
           "symbol": "1229",
           "name": "聯華",
-          "reason": "12/01 量 1,796,222 股×0.1% = 1 張 = NT$40,200 < 10% NAV 下限；隔夜 3 筆重訊（子公司人事、參與神達控股現增）不屬 a 類催化",
+          "reason": "容量低於 10% NAV 下限；a 不成立。",
           "verdict": null
         },
         {
           "symbol": "1476",
           "name": "儒鴻",
-          "reason": "一張 NT$387,000 > 15% NAV 上限；無新官方催化",
+          "reason": "一張 NT$385,000 > 15% NAV。",
           "verdict": null
         },
         {
-          "symbol": "3023",
-          "name": "信邦",
-          "reason": "12/01 量 854,354 股×0.1% = 854 股 < 1 張；一張 NT$274,500 > 15% NAV",
+          "symbol": "5469",
+          "name": "瀚宇博",
+          "reason": "容量低於 10% 下限；a 不成立。",
           "verdict": null
         },
         {
           "symbol": "2540",
           "name": "愛山林",
-          "reason": "c1 未過（收 44.70 < MA20 45.5925）；容量 419 股 < 1 張",
+          "reason": "容量不足一張。",
           "verdict": null
         },
         {
-          "symbol": "1301",
-          "name": null,
-          "reason": "c1–c3 皆未過（專員 preopen cond_c）",
-          "verdict": null
-        },
-        {
-          "symbol": "4906",
-          "name": null,
-          "reason": "c2、c3 未過（專員 preopen cond_c）",
-          "verdict": null
-        },
-        {
-          "symbol": "1101",
-          "name": null,
-          "reason": "202611 STOCK_DAY 307，c 無法判定，不跨日拼接",
+          "symbol": "1210",
+          "name": "大成",
+          "reason": "容量不足一張。",
           "verdict": null
         },
         {
           "symbol": "2453",
-          "name": null,
-          "reason": "F8 未解除",
+          "name": "凌群",
+          "reason": "c 無法判定。",
           "verdict": null
         },
         {
           "symbol": "3708",
-          "name": null,
-          "reason": "D6 減資（公司 11/25 自述 12/01 基準日）；官方停止／恢復買賣表列仍 SOURCE_PENDING（〔識別資訊省略〕）",
+          "name": "上緯投控",
+          "reason": "c 未過＋D6。",
           "verdict": null
         },
         {
-          "symbol": "9933",
-          "name": null,
-          "reason": "D6 減資變更登記，沿用前輪",
+          "symbol": "1101",
+          "name": "台泥",
+          "reason": "c 未過。",
           "verdict": null
         },
         {
-          "symbol": "1802",
-          "name": null,
-          "reason": "c3 未過（t=12/01，專員 verifier-postclose-3）",
+          "symbol": "1301",
+          "name": "台塑",
+          "reason": "c 未過。",
           "verdict": null
         },
         {
-          "symbol": "2367",
-          "name": null,
-          "reason": "c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "5469",
-          "name": null,
-          "reason": "c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "6112",
-          "name": null,
-          "reason": "c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "2337",
-          "name": null,
-          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）；隔夜設備採購重訊不屬 a 類催化",
-          "verdict": null
-        },
-        {
-          "symbol": "6191",
-          "name": null,
-          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "2606",
-          "name": null,
-          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "2426",
-          "name": null,
-          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "1326",
-          "name": null,
-          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "6834",
-          "name": null,
-          "reason": "c2、c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "4989",
-          "name": null,
-          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "1709",
-          "name": null,
-          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "2615",
-          "name": null,
-          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "2351",
-          "name": null,
-          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "2634",
-          "name": null,
-          "reason": "c1–c3 未過（t=12/01，專員 verifier-postclose-3）",
-          "verdict": null
-        },
-        {
-          "symbol": "其餘 68 檔上市新候選（研究員 r2 清單）",
-          "name": null,
-          "reason": "隔夜窗口官方 a 類催化 0 檔（研究員 preopen）；c 未計算",
-          "verdict": null
-        },
-        {
-          "symbol": "上櫃候選（含 c 通過的 5202、6150）",
-          "name": null,
-          "reason": "AMD-2026-11-23-001：MVP 驗收前白名單僅上市普通股，上櫃只作研究證據",
+          "symbol": "4906",
+          "name": "正文",
+          "reason": "c 未過。",
           "verdict": null
         }
       ]
@@ -483,16 +417,16 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9975.4738,
+      "nav": 9969.4033,
       "starting_nav": 10000,
       "position_count": 3,
-      "daily_pnl": -27.5546,
-      "cumulative_pnl": -24.5262,
+      "daily_pnl": -6.0705,
+      "cumulative_pnl": -30.5967,
       "status": "持倉中",
-      "as_of_date": "2026-12-02",
-      "updated_at_taipei": "2026-12-02 20:20",
-      "drawdown_pct": 0.2825,
-      "max_drawdown_pct": 0.2825,
+      "as_of_date": "2026-12-03",
+      "updated_at_taipei": "2026-12-03 08:23",
+      "drawdown_pct": 0.3432,
+      "max_drawdown_pct": 0.3432,
       "today_fills_count": 0,
       "gate": {
         "blocked": false,
@@ -657,6 +591,18 @@
         {
           "t": "2026-12-02 20:00",
           "nav": 9975.4738
+        },
+        {
+          "t": "2026-12-03 00:00",
+          "nav": 9976.3887
+        },
+        {
+          "t": "2026-12-03 04:00",
+          "nav": 9977.2162
+        },
+        {
+          "t": "2026-12-03 08:00",
+          "nav": 9969.4033
         }
       ]
     }
