@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-04 12:32",
+  "generated_at_taipei": "2026-12-04 16:21",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -503,20 +503,20 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9969.4147,
+      "nav": 9968.7857,
       "starting_nav": 10000,
-      "position_count": 3,
-      "daily_pnl": 5.0151,
-      "cumulative_pnl": -30.5853,
+      "position_count": 4,
+      "daily_pnl": 4.3861,
+      "cumulative_pnl": -31.2143,
       "status": "持倉中",
       "as_of_date": "2026-12-04",
-      "updated_at_taipei": "2026-12-04 12:24",
-      "drawdown_pct": 0.3431,
+      "updated_at_taipei": "2026-12-04 16:20",
+      "drawdown_pct": 0.3494,
       "max_drawdown_pct": 0.3932,
-      "today_fills_count": 0,
+      "today_fills_count": 1,
       "gate": {
         "blocked": false,
-        "label": "掃描正常，目前沒有卡關",
+        "label": "掃描正常",
         "detail": null
       },
       "positions": [
@@ -550,6 +550,17 @@
           "price": null,
           "unrealized": null,
           "stop": 35.78711688,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "TRX",
+          "side": "空",
+          "qty": null,
+          "cost": 0.27789,
+          "price": null,
+          "unrealized": null,
+          "stop": 0.29465413,
           "take": null,
           "risk_pct": 0.25
         }
@@ -599,6 +610,15 @@
           "realized": -1.011134,
           "realized_unit": "R",
           "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-04 16:00:00",
+          "symbol": "TRX",
+          "side": "賣",
+          "price": 0.27789,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
         }
       ],
       "nav_series": [
@@ -717,6 +737,10 @@
         {
           "t": "2026-12-04 12:00",
           "nav": 9969.4147
+        },
+        {
+          "t": "2026-12-04 16:00",
+          "nav": 9968.7857
         }
       ]
     }
