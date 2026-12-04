@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-04 16:34",
+  "generated_at_taipei": "2026-12-04 17:25",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -14,8 +14,8 @@
       "starting_nav": 1000000,
       "position_count": 0,
       "status": "空手",
-      "updated_at_taipei": "2026-12-04 07:16",
-      "as_of_date": "2026-12-03",
+      "updated_at_taipei": "2026-12-04 16:53",
+      "as_of_date": "2026-12-04",
       "max_drawdown_pct": "0.0000",
       "today_fills_count": 0,
       "gate": {
@@ -104,6 +104,10 @@
         },
         {
           "t": "2026-12-03",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-12-04",
           "nav": 1000000
         }
       ],
@@ -210,7 +214,7 @@
           "symbol": "3023",
           "name": "信邦",
           "reason": "容量不足一張且一張超 15% 上限，無合規股數。",
-          "verdict": null
+          "verdict": "多重（一張 >15% NAV；容量 <1 張；容量低於 10% 下限）"
         },
         {
           "symbol": "6112",
@@ -222,103 +226,103 @@
           "symbol": "2413",
           "name": "環科",
           "reason": "核心第 3 條：最強反方論點（連續注意史、當沖約 71.49%、融資 6,368→7,315 追價、處置風險）無法排除。",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "6614",
           "name": "資拓宏宇",
           "reason": "a 不成立；反證排除不了。",
-          "verdict": null
+          "verdict": "未被結構排除"
         },
         {
           "symbol": "2471",
           "name": "資通",
           "reason": "a 不成立；新列注意。",
-          "verdict": null
+          "verdict": "整張無法落在 10–15% 帶"
         },
         {
           "symbol": "3029",
           "name": "零壹",
           "reason": "a 不成立。",
-          "verdict": null
+          "verdict": "未被結構排除"
         },
         {
           "symbol": "2254",
           "name": "巨鎧精密-創",
           "reason": "白名單未裁定。",
-          "verdict": null
+          "verdict": "未被結構排除"
         },
         {
           "symbol": "6108",
           "name": "競國",
           "reason": "D6：公司行動落在 D..D+15。",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "9933",
           "name": "中鼎",
           "reason": "D6 沿用。",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "1229",
           "name": "聯華",
           "reason": "容量低於 10% 下限；a 不成立。",
-          "verdict": null
+          "verdict": "容量低於 10% 下限"
         },
         {
           "symbol": "1476",
           "name": "儒鴻",
           "reason": "一張 NT$380,500 > 15% NAV。",
-          "verdict": null
+          "verdict": "一張 >15% NAV"
         },
         {
           "symbol": "5469",
           "name": "瀚宇博",
           "reason": "容量低於 10% 下限；a 不成立。",
-          "verdict": null
+          "verdict": "容量低於 10% 下限"
         },
         {
           "symbol": "2540",
           "name": "愛山林",
           "reason": "容量不足一張。",
-          "verdict": null
+          "verdict": "容量 <1 張"
         },
         {
           "symbol": "1210",
           "name": "大成",
           "reason": "容量低於 10% 下限。",
-          "verdict": null
+          "verdict": "容量低於 10% 下限"
         },
         {
           "symbol": "2465",
           "name": "麗臺（名稱未經本輪核對）",
           "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": null
+          "verdict": "資料不足無法判定"
         },
         {
           "symbol": "3305",
           "name": "昇貿（名稱未經本輪核對）",
           "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": null
+          "verdict": "資料不足無法判定"
         },
         {
           "symbol": "2385",
           "name": "群光（名稱未經本輪核對）",
           "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": null
+          "verdict": "資料不足無法判定"
         },
         {
           "symbol": "5388",
           "name": "中磊（名稱未經本輪核對）",
           "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": null
+          "verdict": "資料不足無法判定"
         },
         {
           "symbol": "6416",
           "name": "瑞祺電通（名稱未經本輪核對）",
           "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": null
+          "verdict": "資料不足無法判定"
         },
         {
           "symbol": "2453",
@@ -833,6 +837,10 @@
       {
         "t": "2026-12-03",
         "close": 42043.09
+      },
+      {
+        "t": "2026-12-04",
+        "close": 40963.46
       }
     ]
   }
