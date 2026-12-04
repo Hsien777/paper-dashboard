@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-03 20:26",
+  "generated_at_taipei": "2026-12-04 08:20",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -14,14 +14,14 @@
       "starting_nav": 1000000,
       "position_count": 0,
       "status": "空手",
-      "updated_at_taipei": "2026-12-02 17:11",
-      "as_of_date": "2026-12-02",
+      "updated_at_taipei": "2026-12-04 07:16",
+      "as_of_date": "2026-12-03",
       "max_drawdown_pct": "0.0000",
       "today_fills_count": 0,
       "gate": {
         "blocked": true,
         "label": "BUY 閘門 fail-closed",
-        "detail": "0 筆委託，BUY 閘門不適用；BUY 閘門依 AMD-2026-11-23-001 仍 fail-closed。現狀：r15g3 已由玄參通過為現行候選版；正式開關與 BUY 閘門維持關閉。正式成交引擎尚未作為正式開關啟用；本日不涉及成交"
+        "detail": "0 筆委託，BUY 閘門不適用；BUY 閘門依 AMD-2026-11-23-001／AMD-2026-12-03-001 仍 fail-closed；r15g3 為現行候選版，正式開關未開"
       },
       "positions": [],
       "fills": [],
@@ -101,9 +101,19 @@
         {
           "t": "2026-12-02",
           "nav": 1000000
+        },
+        {
+          "t": "2026-12-03",
+          "nav": 1000000
         }
       ],
       "decisions": [
+        {
+          "date": "2026-12-04",
+          "action": "HOLD",
+          "reason": "全現金 HOLD。13 檔舊候選中唯一有 a 類催化的 3023（11 月 YoY 35.34%）今日基準 285.50，12/03 量 936,371 股只有 936 股容量、一張 28.55% NAV，無合規股數；新增的 6112 a 微弱且 c3 未過。2413 最強反方論點（注意股史、當沖約 71%、融資追價、處置風險）仍無法排除，依核心第 3 條不買。其餘 c 通過者無 a 類、容量不足、D6 或創新板未驗證。再加 D5 僅部分確認，BUY 閘門依 AMD-2026-11-23-001 仍 fail-closed。",
+          "formal": true
+        },
         {
           "date": "2026-12-03",
           "action": "HOLD",
@@ -199,25 +209,31 @@
         {
           "symbol": "3023",
           "name": "信邦",
-          "reason": "部位上限：最小一張即超過 15% NAV，無合規股數；研究員反證：加速幅度有限、量能偏緊。即使合規，閘門未關最多『可買但閘門未關』。",
+          "reason": "容量不足一張且一張超 15% 上限，無合規股數。",
+          "verdict": null
+        },
+        {
+          "symbol": "6112",
+          "name": "邁達特",
+          "reason": "c3 不成立（MA20 轉下）；當沖約 65.86% 屬弱訊號。",
           "verdict": null
         },
         {
           "symbol": "2413",
           "name": "環科",
-          "reason": "核心第 3 條：最強反方論點（連續注意、高當沖、可能轉處置）已由 12/02 晚間注意公告證實，無法排除；累計次數官方原值 1，不推算。",
+          "reason": "核心第 3 條：最強反方論點（連續注意史、當沖約 71.49%、融資 6,368→7,315 追價、處置風險）無法排除。",
           "verdict": null
         },
         {
           "symbol": "6614",
           "name": "資拓宏宇",
-          "reason": "a 不成立；另新列注意屬反方論點。",
+          "reason": "a 不成立；反證排除不了。",
           "verdict": null
         },
         {
           "symbol": "2471",
           "name": "資通",
-          "reason": "a 不成立。",
+          "reason": "a 不成立；新列注意。",
           "verdict": null
         },
         {
@@ -229,7 +245,7 @@
         {
           "symbol": "2254",
           "name": "巨鎧精密-創",
-          "reason": "創新板白名單未裁定，嚴格處理。",
+          "reason": "白名單未裁定。",
           "verdict": null
         },
         {
@@ -241,19 +257,19 @@
         {
           "symbol": "9933",
           "name": "中鼎",
-          "reason": "D6 沿用前輪。",
+          "reason": "D6 沿用。",
           "verdict": null
         },
         {
           "symbol": "1229",
           "name": "聯華",
-          "reason": "容量低於 10% NAV 下限；a 不成立。",
+          "reason": "容量低於 10% 下限；a 不成立。",
           "verdict": null
         },
         {
           "symbol": "1476",
           "name": "儒鴻",
-          "reason": "一張 NT$385,000 > 15% NAV。",
+          "reason": "一張 NT$380,500 > 15% NAV。",
           "verdict": null
         },
         {
@@ -271,37 +287,67 @@
         {
           "symbol": "1210",
           "name": "大成",
-          "reason": "容量不足一張。",
+          "reason": "容量低於 10% 下限。",
+          "verdict": null
+        },
+        {
+          "symbol": "2465",
+          "name": "麗臺（名稱未經本輪核對）",
+          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
+          "verdict": null
+        },
+        {
+          "symbol": "3305",
+          "name": "昇貿（名稱未經本輪核對）",
+          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
+          "verdict": null
+        },
+        {
+          "symbol": "2385",
+          "name": "群光（名稱未經本輪核對）",
+          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
+          "verdict": null
+        },
+        {
+          "symbol": "5388",
+          "name": "中磊（名稱未經本輪核對）",
+          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
+          "verdict": null
+        },
+        {
+          "symbol": "6416",
+          "name": "瑞祺電通（名稱未經本輪核對）",
+          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
           "verdict": null
         },
         {
           "symbol": "2453",
           "name": "凌群",
-          "reason": "c 無法判定。",
+          "reason": "c 無法判定：F8 序列 SOURCE_PENDING",
           "verdict": null
         },
         {
           "symbol": "3708",
           "name": "上緯投控",
-          "reason": "c 未過＋D6。",
+          "reason": "c 未過（收 89.80）＋D6 減資停復牌表列 SOURCE_PENDING（〔識別資訊省略〕）",
           "verdict": null
         },
         {
           "symbol": "1101",
           "name": "台泥",
-          "reason": "c 未過。",
+          "reason": "c 未過（收 25.00）",
           "verdict": null
         },
         {
           "symbol": "1301",
           "name": "台塑",
-          "reason": "c 未過。",
+          "reason": "c 未過（收 63.00）",
           "verdict": null
         },
         {
           "symbol": "4906",
           "name": "正文",
-          "reason": "c 未過。",
+          "reason": "c 未過（收 33.35）",
           "verdict": null
         }
       ]
@@ -441,15 +487,15 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9964.3996,
+      "nav": 9971.5579,
       "starting_nav": 10000,
       "position_count": 3,
-      "daily_pnl": -11.0742,
-      "cumulative_pnl": -35.6004,
+      "daily_pnl": 7.1583,
+      "cumulative_pnl": -28.4421,
       "status": "持倉中",
-      "as_of_date": "2026-12-03",
-      "updated_at_taipei": "2026-12-03 20:21",
-      "drawdown_pct": 0.3932,
+      "as_of_date": "2026-12-04",
+      "updated_at_taipei": "2026-12-04 08:19",
+      "drawdown_pct": 0.3217,
       "max_drawdown_pct": 0.3932,
       "today_fills_count": 0,
       "gate": {
@@ -639,6 +685,18 @@
         {
           "t": "2026-12-03 20:00",
           "nav": 9964.3996
+        },
+        {
+          "t": "2026-12-04 00:00",
+          "nav": 9975.4474
+        },
+        {
+          "t": "2026-12-04 04:00",
+          "nav": 9967.5725
+        },
+        {
+          "t": "2026-12-04 08:00",
+          "nav": 9971.5579
         }
       ]
     }
@@ -723,6 +781,10 @@
       {
         "t": "2026-12-02",
         "close": 41252.01
+      },
+      {
+        "t": "2026-12-03",
+        "close": 42043.09
       }
     ]
   }
