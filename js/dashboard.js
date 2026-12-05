@@ -3,7 +3,12 @@
 const content = document.querySelector("#content");
 const tabs = document.querySelector("#tabs");
 const loadState = document.querySelector("#load-state");
-const colors = { tw: "#006e65", s2: "#315bc3", v2: "#8b3f90", benchmark: "#596c7b" };
+const colors = {
+  tw: "#006e65", s2: "#315bc3", v2: "#8b3f90", benchmark: "#596c7b",
+  turtle_crypto: "#c05621", turtle_traditional: "#0e7490",
+  turtle_crypto_bh: "#596c7b", turtle_traditional_bh: "#596c7b",
+};
+const fallbackColors = ["#73510d", "#9c3455", "#455b9e", "#50702f"];
 const units = { TWD: "元", USD: "美元", R: "R" };
 const missing = "資料缺";
 const numberFormat = new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 20 });
@@ -36,9 +41,20 @@ function panel(title) {
   return section;
 }
 
+function seriesColor(id) {
+  if (Object.hasOwn(colors, id)) return colors[id];
+  let index = 0;
+  for (const character of id) index = (index + character.codePointAt(0)) % fallbackColors.length;
+  return fallbackColors[index];
+}
+
 function markSeries(node, id) {
-  node.style.setProperty("--series", colors[id]);
+  node.style.setProperty("--series", seriesColor(id));
   return node;
+}
+
+function systemFormatter(system) {
+  return system.money_decimals === 2 || system.id === "v2" ? fixedTwo : undefined;
 }
 
 function card(system) {
@@ -47,7 +63,7 @@ function card(system) {
   const state = system.status === "持倉中" ? " active" : system.status === "暫停" ? " paused" : "";
   head.append(element("h2", system.name), element("span", system.status, "status" + state));
   const metrics = element("dl", undefined, "metrics");
-  const formatter = system.id === "v2" ? fixedTwo : undefined;
+  const formatter = systemFormatter(system);
   const results = [
     ["淨值", money(system.nav, system.currency, false, formatter)],
     ["今日盈虧", money(system.daily_pnl, system.currency, true, formatter), system.daily_pnl],
@@ -62,7 +78,12 @@ function card(system) {
     metrics.append(metric);
   }
   const updated = system.updated_at_taipei ? system.updated_at_taipei + "（台北時間）" : missing;
-  node.append(head, metrics, element("p", "最後更新　" + updated, "secondary"));
+  node.append(head, metrics);
+  if (Number.isFinite(system.trade_count) && Number.isFinite(system.trade_target)) {
+    node.append(element("p", "已平倉 " + Math.trunc(system.trade_count) + "/" +
+      Math.trunc(system.trade_target), "secondary trade-progress"));
+  }
+  node.append(element("p", "最後更新　" + updated, "secondary"));
   return node;
 }
 
@@ -72,6 +93,17 @@ function normalized(rows, key) {
     t: row.t,
     value: Number.isFinite(row[key]) && base ? row[key] / base * 100 : null,
   })) ?? [];
+}
+
+function buyAndHoldLine(system, transform) {
+  return {
+    id: system.id + "_bh", name: system.buy_and_hold?.name ?? "買進持有",
+    rows: transform(system.buy_and_hold?.series), dashed: true,
+  };
+}
+
+function navValues(rows) {
+  return rows?.map(row => ({ t: row.t, value: row.nav })) ?? [];
 }
 
 function svgElement(tag, attributes = {}, label) {
@@ -95,7 +127,9 @@ const axisMoney = new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 2 });
 const adaptiveAxisFormats = [axisNumber, axisMoney,
   new Intl.NumberFormat("zh-TW", { maximumFractionDigits: 3 })];
 
-function renderChart(section, series, label, { showTime = false, monetary = false, adaptiveTicks = false } = {}) {
+function renderChart(section, series, label, {
+  showTime = false, monetary = false, adaptiveTicks = false, monetaryFormatter,
+} = {}) {
   const legend = element("ul", undefined, "legend");
   for (const line of series) {
     const item = element("li");
@@ -132,7 +166,7 @@ function renderChart(section, series, label, { showTime = false, monetary = fals
   const y = value => top + (max - value) / (max - min) * (bottom - top);
   const svg = svgElement("svg", { viewBox: "0 0 " + width + " " + height, role: "img", "aria-label": label });
   const tickValues = Array.from({ length: 5 }, (_, i) => min + (max - min) * i / 4);
-  let tickFormat = monetary ? axisMoney : axisNumber;
+  let tickFormat = monetary ? monetaryFormatter ?? axisMoney : axisNumber;
   if (adaptiveTicks) {
     for (const formatter of adaptiveAxisFormats) {
       tickFormat = formatter;
@@ -175,7 +209,7 @@ function renderChart(section, series, label, { showTime = false, monetary = fals
       segment.push([x(time).toFixed(2), y(row.value).toFixed(2)]);
     }
     endSegment();
-    const stroke = colors[line.id];
+    const stroke = seriesColor(line.id);
     const attributes = { d: paths, stroke, class: "chart-line" };
     if (line.dashed) attributes["stroke-dasharray"] = "6 5";
     if (paths) svg.append(svgElement("path", attributes));
@@ -207,6 +241,17 @@ function overview(data) {
     { name: "台股 vs 加權", ids: ["tw", "benchmark"], note: "以期間起點為 100；虛線為加權指數" },
     { name: "S2.0 vs v2", ids: ["s2", "v2"], note: "以期間起點為 100", showTime: true, adaptiveTicks: true },
   ];
+  for (const [id, name] of [
+    ["turtle_crypto", "海龜 幣圈 vs 買進持有"],
+    ["turtle_traditional", "海龜 傳統 vs 買進持有"],
+  ]) {
+    const system = data.systems.find(item => item.id === id);
+    if (!system) continue;
+    const benchmark = buyAndHoldLine(system, rows => normalized(rows, "nav"));
+    series.push(benchmark);
+    comparisons.push({ name, ids: [id, benchmark.id], adaptiveTicks: true,
+      note: "以期間起點為 100；虛線為買進持有" });
+  }
   const controls = element("div", undefined, "chart-switch");
   controls.setAttribute("role", "group");
   controls.setAttribute("aria-label", "選擇比較圖");
@@ -306,8 +351,10 @@ function table(section, rows, columns, empty, sortable = false) {
 function detail(system) {
   const stack = element("div", undefined, "stack");
   const summary = card(system);
-  const formatter = system.id === "v2" ? fixedTwo : undefined;
-  if (system.id === "v2" && system.formal_name) summary.append(element("p", system.formal_name, "secondary"));
+  const formatter = systemFormatter(system);
+  if (system.formal_name && (system.id === "v2" || String(system.id).startsWith("turtle_"))) {
+    summary.append(element("p", system.formal_name, "secondary"));
+  }
 
   const holdings = panel("持倉");
   const priceColumn = (label, key) => ({ label, key, className: "numeric",
@@ -337,9 +384,12 @@ function detail(system) {
   table(fills, system.fills, fillColumns, "目前無成交", true);
 
   const chart = panel("淨值曲線");
-  renderChart(chart, [{ id: system.id, name: system.name,
-    rows: system.nav_series?.map(row => ({ t: row.t, value: row.nav })) ?? [] }],
-  system.name + "的淨值曲線", { showTime: system.currency === "USD", monetary: true });
+  const series = [{ id: system.id, name: system.name, rows: navValues(system.nav_series) }];
+  if (system.buy_and_hold?.series) series.push(buyAndHoldLine(system, navValues));
+  renderChart(chart, series, system.name + "的淨值曲線", {
+    showTime: system.time_axis !== "date" && system.currency === "USD",
+    monetary: true, monetaryFormatter: system.money_decimals === 2 ? formatter : undefined,
+  });
   chart.append(element("p", "原幣單位 " + units[system.currency] + "　｜　最大回撤 " +
     percent(system.max_drawdown_pct, formatter), "secondary"));
   stack.append(summary, holdings, fills, chart);

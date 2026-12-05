@@ -54,6 +54,7 @@ button:focus-visible, [tabindex]:focus-visible { outline: 3px solid #2582a4; out
 .metrics dd { margin: .15rem 0 0; overflow-wrap: anywhere; }
 .metrics > :first-child dd { font-size: 1.55rem; font-weight: 680; }
 .secondary { margin-top: .5rem; line-height: 1.55; }
+.trade-progress { white-space: nowrap; }
 .positive { color: #a52d40; }
 .negative { color: #08705b; }
 .highlights { margin-top: 1rem; }
