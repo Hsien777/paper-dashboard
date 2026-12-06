@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-05 21:05",
+  "generated_at_taipei": "2026-12-06 09:01",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -765,15 +765,15 @@
       "name": "海龜 幣圈 C",
       "formal_name": "海龜 C 版（USDT 永續，多空）",
       "currency": "USD",
-      "nav": 100000,
+      "nav": 99071.6694499411,
       "starting_nav": 100000,
-      "cash": 100000,
+      "cash": 99989.79306717364,
       "daily_pnl": null,
-      "cumulative_pnl": 0,
-      "position_count": 0,
-      "status": "空手",
-      "as_of_date": "2026-12-04",
-      "updated_at_taipei": "2026-12-05 18:03",
+      "cumulative_pnl": -928.3305500589,
+      "position_count": 5,
+      "status": "持倉中",
+      "as_of_date": "2026-12-05",
+      "updated_at_taipei": "2026-12-06 09:00",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -781,16 +781,77 @@
       "money_decimals": 2,
       "time_axis": "date",
       "gate": {
-        "blocked": false,
-        "label": "尚未計入起算後的 K 棒",
-        "detail": null
+        "blocked": true,
+        "label": "執行有警示",
+        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則"
       },
-      "positions": [],
+      "positions": [
+        {
+          "symbol": "BTCUSDT",
+          "side": null,
+          "qty": 0.13450478,
+          "cost": 41668.655,
+          "price": 43061.4,
+          "unrealized": null,
+          "stop": 49103.335,
+          "take": null
+        },
+        {
+          "symbol": "ETHUSDT",
+          "side": null,
+          "qty": 4.4442272,
+          "cost": 1321.5089,
+          "price": 1328.87,
+          "unrealized": null,
+          "stop": 1546.5199,
+          "take": null
+        },
+        {
+          "symbol": "HYPEUSDT",
+          "side": null,
+          "qty": 88.876249,
+          "cost": 55.775098,
+          "price": 58.847,
+          "unrealized": null,
+          "stop": 67.026698,
+          "take": null
+        },
+        {
+          "symbol": "EVAAUSDT",
+          "side": null,
+          "qty": 121.61086,
+          "cost": 0.4027985,
+          "price": 0.4276,
+          "unrealized": null,
+          "stop": 8.6257485,
+          "take": null
+        },
+        {
+          "symbol": "NEARUSDT",
+          "side": null,
+          "qty": 1544.4015,
+          "cost": 2.544727,
+          "price": 2.818,
+          "unrealized": null,
+          "stop": 3.192227,
+          "take": null
+        }
+      ],
       "fills": [],
-      "nav_series": [],
+      "nav_series": [
+        {
+          "t": "2026-12-05",
+          "nav": 99071.6694
+        }
+      ],
       "buy_and_hold": {
         "name": "買進持有（BTC）",
-        "series": []
+        "series": [
+          {
+            "t": "2026-12-05",
+            "nav": 94692.8849
+          }
+        ]
       }
     },
     {
@@ -805,8 +866,8 @@
       "cumulative_pnl": 0,
       "position_count": 0,
       "status": "空手",
-      "as_of_date": "2026-12-04",
-      "updated_at_taipei": "2026-12-05 18:03",
+      "as_of_date": "2026-12-05",
+      "updated_at_taipei": "2026-12-06 09:00",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -814,16 +875,26 @@
       "money_decimals": 2,
       "time_axis": "date",
       "gate": {
-        "blocked": false,
-        "label": "尚未計入起算後的 K 棒",
-        "detail": null
+        "blocked": true,
+        "label": "執行有警示",
+        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則"
       },
       "positions": [],
       "fills": [],
-      "nav_series": [],
+      "nav_series": [
+        {
+          "t": "2026-12-05",
+          "nav": 100000
+        }
+      ],
       "buy_and_hold": {
         "name": "買進持有（8 市場等金額）",
-        "series": []
+        "series": [
+          {
+            "t": "2026-12-05",
+            "nav": 100000.6545
+          }
+        ]
       }
     }
   ],
