@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-06 09:01",
+  "generated_at_taipei": "2026-12-06 09:03",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -773,7 +773,7 @@
       "position_count": 5,
       "status": "持倉中",
       "as_of_date": "2026-12-05",
-      "updated_at_taipei": "2026-12-06 09:00",
+      "updated_at_taipei": "2026-12-06 09:03",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -867,7 +867,7 @@
       "position_count": 0,
       "status": "空手",
       "as_of_date": "2026-12-05",
-      "updated_at_taipei": "2026-12-06 09:00",
+      "updated_at_taipei": "2026-12-06 09:03",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
