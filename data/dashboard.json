@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-06 09:03",
+  "generated_at_taipei": "2026-12-07 08:25",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -113,6 +113,12 @@
       ],
       "decisions": [
         {
+          "date": "2026-12-07",
+          "action": "HOLD",
+          "reason": "全現金 HOLD。隔夜研究與官方核對皆無新 a 類催化：3023 是唯一 a 成立者，但一張 28.45% NAV 被結構性排除；6112、2471 12/04 晚間列注意（第十三款）；2413 反方論點仍不能完全排除且無 a；6108 D6 命中；其餘 a 不成立、c 不過、容量不足或創新板無法驗證。BUY 閘門依 AMD-2026-11-23-001／AMD-2026-12-03-001 仍 fail-closed。",
+          "formal": true
+        },
+        {
           "date": "2026-12-04",
           "action": "HOLD",
           "reason": "全現金 HOLD。13 檔舊候選中唯一有 a 類催化的 3023（11 月 YoY 35.34%）今日基準 285.50，12/03 量 936,371 股只有 936 股容量、一張 28.55% NAV，無合規股數；新增的 6112 a 微弱且 c3 未過。2413 最強反方論點（注意股史、當沖約 71%、融資追價、處置風險）仍無法排除，依核心第 3 條不買。其餘 c 通過者無 a 類、容量不足、D6 或創新板未驗證。再加 D5 僅部分確認，BUY 閘門依 AMD-2026-11-23-001 仍 fail-closed。",
@@ -213,145 +219,163 @@
         {
           "symbol": "3023",
           "name": "信邦",
-          "reason": "容量不足一張且一張超 15% 上限，無合規股數。",
-          "verdict": "多重（一張 >15% NAV；容量 <1 張；容量低於 10% 下限）"
+          "reason": "一張超15%上限，結構性排除",
+          "verdict": null
         },
         {
           "symbol": "6112",
           "name": "邁達特",
-          "reason": "c3 不成立（MA20 轉下）；當沖約 65.86% 屬弱訊號。",
+          "reason": "a弱；12/04列注意（第十三款，累計原值1），當沖約56%",
           "verdict": null
         },
         {
           "symbol": "2413",
           "name": "環科",
-          "reason": "核心第 3 條：最強反方論點（連續注意史、當沖約 71.49%、融資 6,368→7,315 追價、處置風險）無法排除。",
-          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
+          "reason": "a不成立；最強反方（12/02注意、高當沖、12/04收57.20走弱）不能完全排除",
+          "verdict": null
         },
         {
           "symbol": "6614",
-          "name": "資拓宏宇",
-          "reason": "a 不成立；反證排除不了。",
-          "verdict": "未被結構排除"
+          "name": null,
+          "reason": "a不成立",
+          "verdict": null
         },
         {
           "symbol": "2471",
           "name": "資通",
-          "reason": "a 不成立；新列注意。",
-          "verdict": "整張無法落在 10–15% 帶"
+          "reason": "a不成立；12/04列注意（第十三款，累計原值1）",
+          "verdict": null
         },
         {
           "symbol": "3029",
-          "name": "零壹",
-          "reason": "a 不成立。",
-          "verdict": "未被結構排除"
-        },
-        {
-          "symbol": "2254",
-          "name": "巨鎧精密-創",
-          "reason": "白名單未裁定。",
-          "verdict": "未被結構排除"
+          "name": null,
+          "reason": "a不成立；一張超15%",
+          "verdict": null
         },
         {
           "symbol": "6108",
           "name": "競國",
-          "reason": "D6：公司行動落在 D..D+15。",
-          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
+          "reason": "D6：12/10停止買賣至12/18（TWTAVU）",
+          "verdict": null
         },
         {
           "symbol": "9933",
           "name": "中鼎",
-          "reason": "D6 沿用。",
-          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
+          "reason": "D6減資沿用；a不成立",
+          "verdict": null
         },
         {
           "symbol": "1229",
           "name": "聯華",
-          "reason": "容量低於 10% 下限；a 不成立。",
-          "verdict": "容量低於 10% 下限"
+          "reason": "a不成立；容量不足10% NAV下限",
+          "verdict": null
         },
         {
           "symbol": "1476",
           "name": "儒鴻",
-          "reason": "一張 NT$380,500 > 15% NAV。",
-          "verdict": "一張 >15% NAV"
-        },
-        {
-          "symbol": "5469",
-          "name": "瀚宇博",
-          "reason": "容量低於 10% 下限；a 不成立。",
-          "verdict": "容量低於 10% 下限"
+          "reason": "a不成立；一張超15%",
+          "verdict": null
         },
         {
           "symbol": "2540",
-          "name": "愛山林",
-          "reason": "容量不足一張。",
-          "verdict": "容量 <1 張"
+          "name": null,
+          "reason": "容量不足一張",
+          "verdict": null
         },
         {
           "symbol": "1210",
           "name": "大成",
-          "reason": "容量低於 10% 下限。",
-          "verdict": "容量低於 10% 下限"
-        },
-        {
-          "symbol": "2465",
-          "name": "麗臺（名稱未經本輪核對）",
-          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": "資料不足無法判定"
+          "reason": "容量不足一張",
+          "verdict": null
         },
         {
           "symbol": "3305",
-          "name": "昇貿（名稱未經本輪核對）",
-          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": "資料不足無法判定"
+          "name": "昇貿",
+          "reason": "a不成立",
+          "verdict": null
         },
         {
           "symbol": "2385",
-          "name": "群光（名稱未經本輪核對）",
-          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": "資料不足無法判定"
-        },
-        {
-          "symbol": "5388",
-          "name": "中磊（名稱未經本輪核對）",
-          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": "資料不足無法判定"
+          "name": "群光",
+          "reason": "a不成立",
+          "verdict": null
         },
         {
           "symbol": "6416",
-          "name": "瑞祺電通（名稱未經本輪核對）",
-          "reason": "a 無官方證據；本輪未逐檔深查，不買。",
-          "verdict": "資料不足無法判定"
+          "name": "瑞祺電通",
+          "reason": "a不成立",
+          "verdict": null
         },
         {
-          "symbol": "2453",
-          "name": "凌群",
-          "reason": "c 無法判定：F8 序列 SOURCE_PENDING",
+          "symbol": "2254",
+          "name": "巨鎧精密-創",
+          "reason": "創新板不在白名單、無認定（從嚴）；a不成立",
+          "verdict": null
+        },
+        {
+          "symbol": "4566",
+          "name": "時碩工業",
+          "reason": "c不成立",
+          "verdict": null
+        },
+        {
+          "symbol": "2352",
+          "name": "佳世達",
+          "reason": "c不成立",
+          "verdict": null
+        },
+        {
+          "symbol": "2402",
+          "name": "毅嘉",
+          "reason": "c不成立",
+          "verdict": null
+        },
+        {
+          "symbol": "5469",
+          "name": null,
+          "reason": "c不成立",
           "verdict": null
         },
         {
           "symbol": "3708",
-          "name": "上緯投控",
-          "reason": "c 未過（收 89.80）＋D6 減資停復牌表列 SOURCE_PENDING（〔識別資訊省略〕）",
+          "name": null,
+          "reason": "c不成立；D6減資表列SOURCE_PENDING",
           "verdict": null
         },
         {
           "symbol": "1101",
-          "name": "台泥",
-          "reason": "c 未過（收 25.00）",
+          "name": null,
+          "reason": "c不成立",
           "verdict": null
         },
         {
           "symbol": "1301",
-          "name": "台塑",
-          "reason": "c 未過（收 63.00）",
+          "name": null,
+          "reason": "c不成立",
           "verdict": null
         },
         {
           "symbol": "4906",
-          "name": "正文",
-          "reason": "c 未過（收 33.35）",
+          "name": null,
+          "reason": "c不成立",
+          "verdict": null
+        },
+        {
+          "symbol": "2465",
+          "name": "麗臺",
+          "reason": "c不成立",
+          "verdict": null
+        },
+        {
+          "symbol": "5388",
+          "name": "中磊",
+          "reason": "c不成立",
+          "verdict": null
+        },
+        {
+          "symbol": "2453",
+          "name": null,
+          "reason": "F8無STOCK_DAY序列",
           "verdict": null
         }
       ]
@@ -515,34 +539,23 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9964.6992,
+      "nav": 9962.1163,
       "starting_nav": 10000,
-      "position_count": 4,
-      "daily_pnl": 0.2996,
-      "cumulative_pnl": -35.3008,
+      "position_count": 8,
+      "daily_pnl": -29.4857,
+      "cumulative_pnl": -37.8837,
       "status": "持倉中",
-      "as_of_date": "2026-12-04",
-      "updated_at_taipei": "2026-12-04 20:21",
-      "drawdown_pct": 0.3902,
-      "max_drawdown_pct": 0.3932,
-      "today_fills_count": 1,
+      "as_of_date": "2026-12-07",
+      "updated_at_taipei": "2026-12-07 08:25",
+      "drawdown_pct": 1.0122,
+      "max_drawdown_pct": 1.0214,
+      "today_fills_count": 5,
       "gate": {
         "blocked": false,
-        "label": "掃描正常，目前沒有卡關",
+        "label": "掃描正常",
         "detail": null
       },
       "positions": [
-        {
-          "symbol": "HYPE",
-          "side": "多",
-          "qty": null,
-          "cost": 65.858,
-          "price": null,
-          "unrealized": null,
-          "stop": 50.01464676,
-          "take": null,
-          "risk_pct": 0.25
-        },
         {
           "symbol": "XMR",
           "side": "空",
@@ -555,17 +568,6 @@
           "risk_pct": 0.25
         },
         {
-          "symbol": "LTC",
-          "side": "多",
-          "qty": null,
-          "cost": 43.64,
-          "price": null,
-          "unrealized": null,
-          "stop": 35.78711688,
-          "take": null,
-          "risk_pct": 0.25
-        },
-        {
           "symbol": "TRX",
           "side": "空",
           "qty": null,
@@ -573,6 +575,72 @@
           "price": null,
           "unrealized": null,
           "stop": 0.29465413,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "QNT",
+          "side": "空",
+          "qty": null,
+          "cost": 125.79,
+          "price": null,
+          "unrealized": null,
+          "stop": 136.27307575,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "DOGE",
+          "side": "空",
+          "qty": null,
+          "cost": 0.04697,
+          "price": null,
+          "unrealized": null,
+          "stop": 0.05181532,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "ZEC",
+          "side": "多",
+          "qty": null,
+          "cost": 817.79,
+          "price": null,
+          "unrealized": null,
+          "stop": 473.20399868,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "PEPE",
+          "side": "多",
+          "qty": null,
+          "cost": 3.51e-06,
+          "price": null,
+          "unrealized": null,
+          "stop": 2.31e-06,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "CRV",
+          "side": "空",
+          "qty": null,
+          "cost": 0.1283,
+          "price": null,
+          "unrealized": null,
+          "stop": 0.17999827,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "FET",
+          "side": "空",
+          "qty": null,
+          "cost": 0.09455,
+          "price": null,
+          "unrealized": null,
+          "stop": 0.13010873,
           "take": null,
           "risk_pct": 0.25
         }
@@ -628,6 +696,96 @@
           "symbol": "TRX",
           "side": "賣",
           "price": 0.27789,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-07 08:00:00",
+          "symbol": "HYPE",
+          "side": "賣",
+          "price": null,
+          "realized": -0.212799,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-05 06:00:00",
+          "symbol": "LTC",
+          "side": "賣",
+          "price": null,
+          "realized": -1.010859,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-05 04:00:00",
+          "symbol": "QNT",
+          "side": "賣",
+          "price": 125.79,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-05 08:00:00",
+          "symbol": "DOGE",
+          "side": "賣",
+          "price": 0.04697,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-05 08:00:00",
+          "symbol": "PEPE",
+          "side": "賣",
+          "price": 2.78e-06,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-06 14:00:00",
+          "symbol": "PEPE",
+          "side": "買",
+          "price": null,
+          "realized": -1.041077,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-07 08:00:00",
+          "symbol": "ZEC",
+          "side": "買",
+          "price": 817.79,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-07 08:00:00",
+          "symbol": "PEPE",
+          "side": "買",
+          "price": 3.51e-06,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-07 08:00:00",
+          "symbol": "CRV",
+          "side": "賣",
+          "price": 0.1283,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-07 08:00:00",
+          "symbol": "FET",
+          "side": "賣",
+          "price": 0.09455,
           "realized": null,
           "realized_unit": null,
           "kind": "開倉"
@@ -757,6 +915,66 @@
         {
           "t": "2026-12-04 20:00",
           "nav": 9964.6992
+        },
+        {
+          "t": "2026-12-05 00:00",
+          "nav": 9966.8414
+        },
+        {
+          "t": "2026-12-05 04:00",
+          "nav": 9976.5428
+        },
+        {
+          "t": "2026-12-05 08:00",
+          "nav": 10005.3575
+        },
+        {
+          "t": "2026-12-05 12:00",
+          "nav": 10030.0726
+        },
+        {
+          "t": "2026-12-05 16:00",
+          "nav": 10017.7273
+        },
+        {
+          "t": "2026-12-05 20:00",
+          "nav": 10040.0687
+        },
+        {
+          "t": "2026-12-06 00:00",
+          "nav": 10063.9823
+        },
+        {
+          "t": "2026-12-06 04:00",
+          "nav": 10038.5055
+        },
+        {
+          "t": "2026-12-06 08:00",
+          "nav": 10030.5319
+        },
+        {
+          "t": "2026-12-06 12:00",
+          "nav": 10022.5628
+        },
+        {
+          "t": "2026-12-06 16:00",
+          "nav": 10004.43
+        },
+        {
+          "t": "2026-12-06 20:00",
+          "nav": 9991.602
+        },
+        {
+          "t": "2026-12-07 00:00",
+          "nav": 9967.4089
+        },
+        {
+          "t": "2026-12-07 04:00",
+          "nav": 9961.1895
+        },
+        {
+          "t": "2026-12-07 08:00",
+          "nav": 9962.1163
         }
       ]
     },
