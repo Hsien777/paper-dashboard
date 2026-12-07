@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-07 08:31",
+  "generated_at_taipei": "2026-12-07 08:54",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1043,15 +1043,15 @@
       "name": "海龜 幣圈 C",
       "formal_name": "海龜 C 版（USDT 永續，多空）",
       "currency": "USD",
-      "nav": 99071.6694499411,
+      "nav": 97750.49466324857,
       "starting_nav": 100000,
-      "cash": 99989.79306717364,
-      "daily_pnl": null,
-      "cumulative_pnl": -928.3305500589,
+      "cash": 99994.0200660806,
+      "daily_pnl": -1321.1747,
+      "cumulative_pnl": -2249.50533675143,
       "position_count": 5,
       "status": "持倉中",
-      "as_of_date": "2026-12-05",
-      "updated_at_taipei": "2026-12-06 09:03",
+      "as_of_date": "2026-12-06",
+      "updated_at_taipei": "2026-12-07 08:53",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1069,7 +1069,7 @@
           "side": null,
           "qty": 0.13450478,
           "cost": 41668.655,
-          "price": 43061.4,
+          "price": 46403.6,
           "unrealized": null,
           "stop": 49103.335,
           "take": null
@@ -1079,7 +1079,7 @@
           "side": null,
           "qty": 4.4442272,
           "cost": 1321.5089,
-          "price": 1328.87,
+          "price": 1431.57,
           "unrealized": null,
           "stop": 1546.5199,
           "take": null
@@ -1089,7 +1089,7 @@
           "side": null,
           "qty": 88.876249,
           "cost": 55.775098,
-          "price": 58.847,
+          "price": 62.417,
           "unrealized": null,
           "stop": 67.026698,
           "take": null
@@ -1099,7 +1099,7 @@
           "side": null,
           "qty": 121.61086,
           "cost": 0.4027985,
-          "price": 0.4276,
+          "price": 0.4675,
           "unrealized": null,
           "stop": 8.6257485,
           "take": null
@@ -1109,7 +1109,7 @@
           "side": null,
           "qty": 1544.4015,
           "cost": 2.544727,
-          "price": 2.818,
+          "price": 2.881,
           "unrealized": null,
           "stop": 3.192227,
           "take": null
@@ -1120,6 +1120,10 @@
         {
           "t": "2026-12-05",
           "nav": 99071.6694
+        },
+        {
+          "t": "2026-12-06",
+          "nav": 97750.4947
         }
       ],
       "buy_and_hold": {
@@ -1128,6 +1132,10 @@
           {
             "t": "2026-12-05",
             "nav": 94692.8849
+          },
+          {
+            "t": "2026-12-06",
+            "nav": 102042.4499
           }
         ]
       }
@@ -1140,12 +1148,12 @@
       "nav": 100000,
       "starting_nav": 100000,
       "cash": 100000,
-      "daily_pnl": null,
+      "daily_pnl": 0,
       "cumulative_pnl": 0,
       "position_count": 0,
       "status": "空手",
-      "as_of_date": "2026-12-05",
-      "updated_at_taipei": "2026-12-06 09:03",
+      "as_of_date": "2026-12-06",
+      "updated_at_taipei": "2026-12-07 08:53",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1163,6 +1171,10 @@
         {
           "t": "2026-12-05",
           "nav": 100000
+        },
+        {
+          "t": "2026-12-06",
+          "nav": 100000
         }
       ],
       "buy_and_hold": {
@@ -1171,6 +1183,10 @@
           {
             "t": "2026-12-05",
             "nav": 100000.6545
+          },
+          {
+            "t": "2026-12-06",
+            "nav": 100080.5976
           }
         ]
       }
