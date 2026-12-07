@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-07 16:30",
+  "generated_at_taipei": "2026-12-07 17:46",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -14,8 +14,8 @@
       "starting_nav": 1000000,
       "position_count": 0,
       "status": "空手",
-      "updated_at_taipei": "2026-12-04 16:53",
-      "as_of_date": "2026-12-04",
+      "updated_at_taipei": "2026-12-07 16:51",
+      "as_of_date": "2026-12-07",
       "max_drawdown_pct": "0.0000",
       "today_fills_count": 0,
       "gate": {
@@ -108,6 +108,10 @@
         },
         {
           "t": "2026-12-04",
+          "nav": 1000000
+        },
+        {
+          "t": "2026-12-07",
           "nav": 1000000
         }
       ],
@@ -220,97 +224,97 @@
           "symbol": "3023",
           "name": "信邦",
           "reason": "一張超15%上限，結構性排除",
-          "verdict": null
+          "verdict": "一張 >15% NAV"
         },
         {
           "symbol": "6112",
           "name": "邁達特",
           "reason": "a弱；12/04列注意（第十三款，累計原值1），當沖約56%",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "2413",
           "name": "環科",
           "reason": "a不成立；最強反方（12/02注意、高當沖、12/04收57.20走弱）不能完全排除",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "6614",
           "name": null,
           "reason": "a不成立",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "2471",
           "name": "資通",
           "reason": "a不成立；12/04列注意（第十三款，累計原值1）",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "3029",
           "name": null,
           "reason": "a不成立；一張超15%",
-          "verdict": null
+          "verdict": "一張 >15% NAV"
         },
         {
           "symbol": "6108",
           "name": "競國",
           "reason": "D6：12/10停止買賣至12/18（TWTAVU）",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "9933",
           "name": "中鼎",
           "reason": "D6減資沿用；a不成立",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "1229",
           "name": "聯華",
           "reason": "a不成立；容量不足10% NAV下限",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "1476",
           "name": "儒鴻",
           "reason": "a不成立；一張超15%",
-          "verdict": null
+          "verdict": "一張 >15% NAV"
         },
         {
           "symbol": "2540",
           "name": null,
           "reason": "容量不足一張",
-          "verdict": null
+          "verdict": "容量 <1 張"
         },
         {
           "symbol": "1210",
           "name": "大成",
           "reason": "容量不足一張",
-          "verdict": null
+          "verdict": "容量 <1 張"
         },
         {
           "symbol": "3305",
           "name": "昇貿",
           "reason": "a不成立",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "2385",
           "name": "群光",
           "reason": "a不成立",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "6416",
           "name": "瑞祺電通",
           "reason": "a不成立",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "2254",
           "name": "巨鎧精密-創",
           "reason": "創新板不在白名單、無認定（從嚴）；a不成立",
-          "verdict": null
+          "verdict": "部分判定（容量 ≥1 張；決策未記一張金額，部位帶未判定）"
         },
         {
           "symbol": "4566",
@@ -1296,6 +1300,10 @@
       {
         "t": "2026-12-04",
         "close": 40963.46
+      },
+      {
+        "t": "2026-12-07",
+        "close": 38886.28
       }
     ]
   }
