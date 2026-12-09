@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-09 12:32",
+  "generated_at_taipei": "2026-12-09 16:21",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -659,15 +659,15 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9967.4044,
+      "nav": 9962.092,
       "starting_nav": 10000,
       "position_count": 8,
-      "daily_pnl": 23.308,
-      "cumulative_pnl": -32.5956,
+      "daily_pnl": 17.9956,
+      "cumulative_pnl": -37.908,
       "status": "持倉中",
       "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-09 12:16",
-      "drawdown_pct": 0.9596,
+      "updated_at_taipei": "2026-12-09 16:20",
+      "drawdown_pct": 1.0124,
       "max_drawdown_pct": 1.1912,
       "today_fills_count": 0,
       "gate": {
@@ -1147,6 +1147,10 @@
         {
           "t": "2026-12-09 12:00",
           "nav": 9967.4044
+        },
+        {
+          "t": "2026-12-09 16:00",
+          "nav": 9962.092
         }
       ]
     },
@@ -1163,7 +1167,7 @@
       "position_count": 5,
       "status": "持倉中",
       "as_of_date": "2026-12-08",
-      "updated_at_taipei": "2026-12-09 08:56",
+      "updated_at_taipei": "2026-12-09 13:03",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1173,7 +1177,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.18%（不改動已存資料）；傳統組 TAIEX 2026-12-07 的 K 棒遲到，帳本已處理過該日，沒有補算（已存入資料庫）；傳統組 2026-12-08 無 K 棒的市場：['TAIEX']（視為休市，該日不交易這些市場）"
+        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則"
       },
       "positions": [
         {
@@ -1281,7 +1285,7 @@
       "position_count": 0,
       "status": "空手",
       "as_of_date": "2026-12-08",
-      "updated_at_taipei": "2026-12-09 08:56",
+      "updated_at_taipei": "2026-12-09 13:03",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1291,7 +1295,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.18%（不改動已存資料）；傳統組 TAIEX 2026-12-07 的 K 棒遲到，帳本已處理過該日，沒有補算（已存入資料庫）；傳統組 2026-12-08 無 K 棒的市場：['TAIEX']（視為休市，該日不交易這些市場）"
+        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則"
       },
       "positions": [],
       "fills": [],
@@ -1330,7 +1334,7 @@
           },
           {
             "t": "2026-12-08",
-            "nav": 99495.5432
+            "nav": 99523.5137
           }
         ]
       }
