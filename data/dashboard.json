@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-10 08:19",
+  "generated_at_taipei": "2026-12-10 14:37",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -399,8 +399,8 @@
       "daily_pnl": 0,
       "cumulative_pnl": 0,
       "status": "空手",
-      "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-09 20:30",
+      "as_of_date": "2026-12-10",
+      "updated_at_taipei": "2026-12-10 14:37",
       "drawdown_pct": 0,
       "max_drawdown_pct": 0,
       "today_fills_count": 0,
@@ -659,6 +659,22 @@
         {
           "t": "2026-12-09 20:00",
           "nav": 10000
+        },
+        {
+          "t": "2026-12-10 00:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-10 04:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-10 08:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-10 12:00",
+          "nav": 10000
         }
       ]
     },
@@ -667,20 +683,20 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9931.2277,
+      "nav": 9949.896,
       "starting_nav": 10000,
       "position_count": 4,
-      "daily_pnl": -26.3535,
-      "cumulative_pnl": -68.7723,
+      "daily_pnl": -7.6852,
+      "cumulative_pnl": -50.104,
       "status": "持倉中",
       "as_of_date": "2026-12-10",
-      "updated_at_taipei": "2026-12-10 08:19",
-      "drawdown_pct": 1.3191,
+      "updated_at_taipei": "2026-12-10 14:36",
+      "drawdown_pct": 1.1336,
       "max_drawdown_pct": 1.3191,
       "today_fills_count": 12,
       "gate": {
         "blocked": false,
-        "label": "掃描正常",
+        "label": "掃描正常，目前沒有卡關",
         "detail": null
       },
       "positions": [
@@ -1239,6 +1255,10 @@
         {
           "t": "2026-12-10 08:00",
           "nav": 9931.2277
+        },
+        {
+          "t": "2026-12-10 12:00",
+          "nav": 9949.896
         }
       ]
     },
@@ -1247,43 +1267,33 @@
       "name": "海龜 幣圈 C",
       "formal_name": "海龜 C 版（USDT 永續，多空）",
       "currency": "USD",
-      "nav": 97831.21018202281,
+      "nav": 96981.1836954376,
       "starting_nav": 100000,
-      "cash": 99994.1963616214,
-      "daily_pnl": -82.1783,
-      "cumulative_pnl": -2168.78981797719,
-      "position_count": 5,
+      "cash": 98990.37684323611,
+      "daily_pnl": -850.0265,
+      "cumulative_pnl": -3018.8163045624,
+      "position_count": 4,
       "status": "持倉中",
-      "as_of_date": "2026-12-08",
-      "updated_at_taipei": "2026-12-09 13:03",
+      "as_of_date": "2026-12-09",
+      "updated_at_taipei": "2026-12-10 14:35",
       "max_drawdown_pct": null,
-      "today_fills_count": 0,
-      "trade_count": 0,
+      "today_fills_count": 1,
+      "trade_count": 1,
       "trade_target": 30,
       "money_decimals": 2,
       "time_axis": "date",
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則"
+        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.56%（不改動已存資料）"
       },
       "positions": [
-        {
-          "symbol": "BTCUSDT",
-          "side": null,
-          "qty": 0.13450478,
-          "cost": 41668.655,
-          "price": 47306.5,
-          "unrealized": null,
-          "stop": 49103.335,
-          "take": null
-        },
         {
           "symbol": "ETHUSDT",
           "side": null,
           "qty": 4.4442272,
           "cost": 1321.5089,
-          "price": 1428.59,
+          "price": 1509.29,
           "unrealized": null,
           "stop": 1546.5199,
           "take": null
@@ -1293,7 +1303,7 @@
           "side": null,
           "qty": 88.876249,
           "cost": 55.775098,
-          "price": 59.323,
+          "price": 64.363,
           "unrealized": null,
           "stop": 67.026698,
           "take": null
@@ -1303,7 +1313,7 @@
           "side": null,
           "qty": 121.61086,
           "cost": 0.4027985,
-          "price": 0.4782,
+          "price": 0.4422,
           "unrealized": null,
           "stop": 8.6257485,
           "take": null
@@ -1313,13 +1323,23 @@
           "side": null,
           "qty": 1544.4015,
           "cost": 2.544727,
-          "price": 2.936,
+          "price": 2.808,
           "unrealized": null,
           "stop": 3.192227,
           "take": null
         }
       ],
-      "fills": [],
+      "fills": [
+        {
+          "time_taipei": "2026-12-09",
+          "symbol": "BTCUSDT",
+          "side": null,
+          "price": 49127.887,
+          "realized": -1009.7024,
+          "realized_unit": "USD",
+          "kind": "平倉"
+        }
+      ],
       "nav_series": [
         {
           "t": "2026-12-05",
@@ -1336,6 +1356,10 @@
         {
           "t": "2026-12-08",
           "nav": 97831.2102
+        },
+        {
+          "t": "2026-12-09",
+          "nav": 96981.1837
         }
       ],
       "buy_and_hold": {
@@ -1356,6 +1380,10 @@
           {
             "t": "2026-12-08",
             "nav": 104027.9451
+          },
+          {
+            "t": "2026-12-09",
+            "nav": 110838.9702
           }
         ]
       }
@@ -1372,8 +1400,8 @@
       "cumulative_pnl": 0,
       "position_count": 0,
       "status": "空手",
-      "as_of_date": "2026-12-08",
-      "updated_at_taipei": "2026-12-09 13:03",
+      "as_of_date": "2026-12-09",
+      "updated_at_taipei": "2026-12-10 14:35",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1383,7 +1411,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則"
+        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.56%（不改動已存資料）"
       },
       "positions": [],
       "fills": [],
@@ -1402,6 +1430,10 @@
         },
         {
           "t": "2026-12-08",
+          "nav": 100000
+        },
+        {
+          "t": "2026-12-09",
           "nav": 100000
         }
       ],
@@ -1423,6 +1455,10 @@
           {
             "t": "2026-12-08",
             "nav": 99523.5137
+          },
+          {
+            "t": "2026-12-09",
+            "nav": 99552.4841
           }
         ]
       }
