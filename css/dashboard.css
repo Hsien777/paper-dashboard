@@ -85,3 +85,8 @@ th button:hover { text-decoration: underline; }
   .cards, .highlights { grid-template-columns: 1fr; }
   .panel { padding: .85rem; }
 }
+.p2-filter { display: inline-block; margin-top: .2rem; padding: .3rem .7rem; border-radius: .4rem; font-weight: 700; background: #e8efef; color: #314957; }
+.p2-filter.open { background: #d8f2e9; color: #125340; }
+.p2-filter.closed { background: #fce6d8; color: #873c15; }
+.p2-overview { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 800px) { .p2-overview { grid-template-columns: 1fr; } }
