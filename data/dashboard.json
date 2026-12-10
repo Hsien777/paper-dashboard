@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-10 20:26",
+  "generated_at_taipei": "2026-12-10 21:46",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1282,7 +1282,7 @@
       "position_count": 4,
       "status": "持倉中",
       "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-10 14:35",
+      "updated_at_taipei": "2026-12-10 21:41",
       "max_drawdown_pct": null,
       "today_fills_count": 1,
       "trade_count": 1,
@@ -1292,7 +1292,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.56%（不改動已存資料）"
+        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
@@ -1408,7 +1408,7 @@
       "position_count": 0,
       "status": "空手",
       "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-10 14:35",
+      "updated_at_taipei": "2026-12-10 21:41",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1418,7 +1418,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.56%（不改動已存資料）"
+        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [],
       "fills": [],
@@ -1567,6 +1567,137 @@
       {
         "t": "2026-12-08",
         "close": 38976.81
+      }
+    ]
+  },
+  "period2": {
+    "id": "tw_period2",
+    "name": "台股第二期",
+    "formal_name": "台股第二期（五關＋大盤濾網；主帳有濾網，影子帳不看濾網）",
+    "start_date": "2026-12-09",
+    "base_date": "2026-12-08",
+    "base_taiex": 38976.81,
+    "starting_nav": 1000000,
+    "rules": "每檔＝淨值 20%｜停利 +20%｜停損 −5%｜同時最多 2 檔｜主帳 NT$1,000,000",
+    "as_of_date": "2026-12-10",
+    "updated_at_taipei": "2026-12-10 19:38",
+    "filter": {
+      "date": "2026-12-10",
+      "state": "關",
+      "taiex_close": 38880.12,
+      "taiex_ma20": 39767.33,
+      "gap_pct": -2.23,
+      "detail": "加權收盤在 20 日均線之下，主帳不開新單；影子帳照記"
+    },
+    "main": {
+      "id": "main",
+      "name": "主帳（有濾網）",
+      "nav": 1000000,
+      "cumulative_pct": 0,
+      "cash": 1000000,
+      "position_count": 0,
+      "positions": []
+    },
+    "shadow": {
+      "id": "shadow",
+      "name": "影子帳（不看濾網）",
+      "nav": 995932,
+      "cumulative_pct": -0.41,
+      "cash": 599795.98,
+      "position_count": 2,
+      "positions": [
+        {
+          "code": "1808",
+          "name": "潤隆",
+          "industry": "建材營造",
+          "market": "TWSE",
+          "entry_date": "2026-12-09",
+          "entry": 45.6,
+          "shares": 4385,
+          "last": 44.9,
+          "stop": 43.32,
+          "take": 54.72,
+          "hold_days": 1
+        },
+        {
+          "code": "9933",
+          "name": "中鼎",
+          "industry": "其他",
+          "market": "TWSE",
+          "entry_date": "2026-12-10",
+          "entry": 62.5,
+          "shares": 3188,
+          "last": 62.5,
+          "stop": 59.38,
+          "take": 75,
+          "hold_days": 0
+        }
+      ]
+    },
+    "nav_comparison": [
+      {
+        "t": "2026-12-08",
+        "filter": null,
+        "main_nav": 1000000,
+        "main_pct": 0,
+        "shadow_nav": 1000000,
+        "shadow_pct": 0,
+        "taiex_close": 38976.81,
+        "taiex_pct": 0
+      },
+      {
+        "t": "2026-12-09",
+        "filter": "關",
+        "main_nav": 1000000,
+        "main_pct": 0,
+        "shadow_nav": 999500,
+        "shadow_pct": -0.05,
+        "taiex_close": 38633.29,
+        "taiex_pct": -0.88
+      },
+      {
+        "t": "2026-12-10",
+        "filter": "關",
+        "main_nav": 1000000,
+        "main_pct": 0,
+        "shadow_nav": 995932,
+        "shadow_pct": -0.41,
+        "taiex_close": 38880.12,
+        "taiex_pct": -0.25
+      }
+    ],
+    "trades": [
+      {
+        "date": "2026-12-09",
+        "book": "影子帳",
+        "action": "買進",
+        "code": "1808",
+        "name": "潤隆",
+        "price": 45.6,
+        "shares": 4385,
+        "amount": 199956,
+        "reason": "五關訊號(影子帳:濾網不計)",
+        "stop": 43.32,
+        "take": 54.72,
+        "hold_days": null,
+        "net_pnl": null,
+        "note": "訊號日=進場日，收盤價"
+      },
+      {
+        "date": "2026-12-10",
+        "book": "影子帳",
+        "action": "買進",
+        "code": "9933",
+        "name": "中鼎",
+        "price": 62.5,
+        "shares": 3188,
+        "amount": 199250,
+        "reason": "五關訊號(影子帳:濾網不計)",
+        "stop": 59.38,
+        "take": 75,
+        "hold_days": null,
+        "net_pnl": null,
+        "note": "訊號日=進場日，收盤價"
       }
     ]
   }
