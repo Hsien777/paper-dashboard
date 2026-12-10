@@ -7,6 +7,7 @@ const colors = {
   tw: "#006e65", s2: "#315bc3", v2: "#8b3f90", benchmark: "#596c7b",
   turtle_crypto: "#c05621", turtle_traditional: "#0e7490",
   turtle_crypto_bh: "#596c7b", turtle_traditional_bh: "#596c7b",
+  tw_p2_main: "#006e65", tw_p2_shadow: "#b45309", tw_p2_taiex: "#596c7b",
 };
 const fallbackColors = ["#73510d", "#9c3455", "#455b9e", "#50702f"];
 const units = { TWD: "元", USD: "美元", R: "R" };
@@ -227,6 +228,33 @@ function renderChart(section, series, label, {
   }
 }
 
+function period2Overview(p2) {
+  const section = panel("台股第二期（" + (p2.start_date ?? missing) + " 起）");
+  const filter = p2.filter;
+  const grid = element("div", undefined, "highlights p2-overview");
+  const items = [
+    ["tw_p2_main", "大盤濾網", (filter?.state ?? missing) + (filter?.date ? "（" + filter.date + "）" : ""),
+      filter ? "加權 " + number(filter.taiex_close, "", false, fixedTwo) + "，20 日均線 " +
+        number(filter.taiex_ma20, "", false, fixedTwo) + "（" + pctSigned(filter.gap_pct) + "）" : null],
+    ["tw_p2_main", p2.main?.name ?? "主帳", "淨值 NT$ " + number(p2.main?.nav),
+      "累積 " + pctSigned(p2.main?.cumulative_pct) + "　持倉 " + number(p2.main?.position_count, " 檔")],
+    ["tw_p2_shadow", p2.shadow?.name ?? "影子帳", "淨值 NT$ " + number(p2.shadow?.nav),
+      "累積 " + pctSigned(p2.shadow?.cumulative_pct) + "　持倉 " + number(p2.shadow?.position_count, " 檔")],
+  ];
+  const last = p2.nav_comparison?.[p2.nav_comparison.length - 1];
+  items.push(["tw_p2_taiex", "加權指數", "收盤 " + number(last?.taiex_close, "", false, fixedTwo),
+    "累積 " + pctSigned(last?.taiex_pct) + "（自 " + (p2.base_date ?? missing) + "）"]);
+  for (const [color, title, line1, line2] of items) {
+    const item = markSeries(element("article", undefined, "highlight"), color);
+    item.append(element("h3", title), element("p", line1));
+    if (line2) item.append(element("p", line2, "secondary"));
+    grid.append(item);
+  }
+  section.append(grid, element("p", "資料日期 " + (p2.as_of_date ?? missing) + "　｜　最後更新 " +
+    (p2.updated_at_taipei ? p2.updated_at_taipei + "（台北時間）" : missing) + "　｜　詳見「台股第二期」分頁", "secondary"));
+  return section;
+}
+
 function overview(data) {
   const stack = element("div", undefined, "stack");
   const cards = element("div", undefined, "cards");
@@ -286,6 +314,7 @@ function overview(data) {
   }
   highlights.append(grid);
   stack.append(cards, chart, highlights);
+  if (data.period2) stack.append(period2Overview(data.period2));
   return stack;
 }
 
@@ -412,6 +441,135 @@ function detail(system) {
   return stack;
 }
 
+const pctTwo = new Intl.NumberFormat("zh-TW", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+function pctSigned(value) {
+  return number(value, "%", true, pctTwo);
+}
+
+function toneOf(value) {
+  return value > 0 ? "positive" : value < 0 ? "negative" : "";
+}
+
+function period2BookCard(book, currencyLabel) {
+  const node = markSeries(element("article", undefined, "panel card"),
+    book?.id === "shadow" ? "tw_p2_shadow" : "tw_p2_main");
+  const count = book?.position_count;
+  const head = element("div", undefined, "card-head");
+  head.append(element("h2", book?.name), element("span",
+    count == null ? missing : count > 0 ? "持倉中" : "空手", "status" + (count > 0 ? " active" : "")));
+  const metrics = element("dl", undefined, "metrics");
+  const rows = [
+    ["淨值", Number.isFinite(book?.nav) ? "NT$ " + numberFormat.format(book.nav) : missing, ""],
+    ["累積報酬（自 " + currencyLabel + "）", pctSigned(book?.cumulative_pct), toneOf(book?.cumulative_pct)],
+    ["現金", Number.isFinite(book?.cash) ? "NT$ " + numberFormat.format(Math.round(book.cash)) : missing, ""],
+    ["持倉數", number(count, " 檔"), ""],
+  ];
+  for (const [label, value, tone] of rows) {
+    const metric = element("div");
+    metric.append(element("dt", label), element("dd", value, tone));
+    metrics.append(metric);
+  }
+  node.append(head, metrics);
+  return node;
+}
+
+function period2Holdings(book) {
+  const section = panel("持倉｜" + (book?.name ?? missing));
+  const price = (label, key) => ({ label, key, className: "numeric",
+    format: row => number(row[key], "", false, fixedTwo) });
+  table(section, book?.positions, [
+    { label: "標的", format: row => [row.code, row.name].filter(Boolean).join(" ") || missing },
+    { label: "進場日", key: "entry_date", className: "timestamp" },
+    price("進場價", "entry"), price("現價", "last"),
+    { label: "股數", key: "shares", className: "numeric", format: row => number(row.shares) },
+    price("停損（−5%）", "stop"), price("停利（+20%）", "take"),
+    { label: "持有", key: "hold_days", className: "nowrap",
+      format: row => Number.isFinite(row.hold_days) ? "第 " + row.hold_days + " 日" : missing },
+  ], "目前空手");
+  return section;
+}
+
+function period2Detail(p2) {
+  const stack = element("div", undefined, "stack");
+  const baseLabel = p2.base_date ? p2.base_date.slice(5).replace("-", "/") + " 基準" : "基準";
+
+  const status = panel("台股第二期｜今日狀態");
+  const filter = p2.filter;
+  const filterText = filter?.state ? "大盤濾網：" + filter.state : "大盤濾網：" + missing;
+  const badge = element("p", filterText, "p2-filter" + (filter?.state === "開" ? " open" : filter?.state === "關" ? " closed" : ""));
+  status.append(badge);
+  if (filter) {
+    status.append(element("p", (filter.date ?? missing) + "　加權收盤 " + number(filter.taiex_close, "", false, fixedTwo) +
+      "　20 日均線 " + number(filter.taiex_ma20, "", false, fixedTwo) +
+      "（" + pctSigned(filter.gap_pct) + "）" + (filter.detail ? "　" + filter.detail : ""), "secondary"));
+  }
+  status.append(element("p", "資料日期 " + (p2.as_of_date ?? missing) + "　｜　最後更新 " +
+    (p2.updated_at_taipei ? p2.updated_at_taipei + "（台北時間）" : missing), "secondary"));
+  status.append(element("p", "規則：" + (p2.rules ?? missing) + "　｜　起算日 " + (p2.start_date ?? missing) +
+    "，以 " + (p2.base_date ?? missing) + " 為基準", "secondary"));
+  stack.append(status);
+
+  const cards = element("div", undefined, "cards p2-cards");
+  cards.append(period2BookCard(p2.main, baseLabel), period2BookCard(p2.shadow, baseLabel));
+  const taiexCard = markSeries(element("article", undefined, "panel card"), "tw_p2_taiex");
+  const last = p2.nav_comparison?.[p2.nav_comparison.length - 1];
+  const taiexHead = element("div", undefined, "card-head");
+  taiexHead.append(element("h2", "加權指數（對照）"));
+  const taiexMetrics = element("dl", undefined, "metrics");
+  for (const [label, value, tone] of [
+    ["收盤", number(last?.taiex_close, "", false, fixedTwo), ""],
+    ["累積漲跌（自 " + baseLabel + "）", pctSigned(last?.taiex_pct), toneOf(last?.taiex_pct)],
+  ]) {
+    const metric = element("div");
+    metric.append(element("dt", label), element("dd", value, tone));
+    taiexMetrics.append(metric);
+  }
+  taiexCard.append(taiexHead, taiexMetrics);
+  cards.append(taiexCard);
+  stack.append(cards);
+
+  const chart = panel("累積報酬比較｜主帳 vs 影子帳 vs 加權（以 " + (p2.base_date ?? missing) + " 為基準）");
+  const rows = p2.nav_comparison ?? [];
+  renderChart(chart, [
+    { id: "tw_p2_main", name: "主帳（有濾網）", rows: rows.map(row => ({ t: row.t, value: row.main_pct })) },
+    { id: "tw_p2_shadow", name: "影子帳（不看濾網）", rows: rows.map(row => ({ t: row.t, value: row.shadow_pct })) },
+    { id: "tw_p2_taiex", name: "加權指數", dashed: true, rows: rows.map(row => ({ t: row.t, value: row.taiex_pct })) },
+  ], "台股第二期累積報酬比較", { monetary: true, monetaryFormatter: { format: value => pctTwo.format(value) + "%" } });
+  stack.append(chart);
+
+  const compare = panel("每日淨值與累積報酬");
+  table(compare, rows.length ? rows : null, [
+    { label: "日期", key: "t", className: "timestamp", format: row => row.t === p2.base_date ? row.t + "（基準）" : row.t },
+    { label: "濾網", key: "filter", format: row => row.filter ?? (row.t === p2.base_date ? "—" : missing) },
+    { label: "主帳淨值", key: "main_nav", className: "numeric", format: row => number(row.main_nav) },
+    { label: "主帳累積", key: "main_pct", className: "numeric", format: row => pctSigned(row.main_pct) },
+    { label: "影子帳淨值", key: "shadow_nav", className: "numeric", format: row => number(row.shadow_nav) },
+    { label: "影子帳累積", key: "shadow_pct", className: "numeric", format: row => pctSigned(row.shadow_pct) },
+    { label: "加權收盤", key: "taiex_close", className: "numeric", format: row => number(row.taiex_close, "", false, fixedTwo) },
+    { label: "加權累積", key: "taiex_pct", className: "numeric", format: row => pctSigned(row.taiex_pct) },
+  ], "目前無每日淨值紀錄");
+  stack.append(compare);
+
+  stack.append(period2Holdings(p2.main), period2Holdings(p2.shadow));
+
+  const trades = panel("交易紀錄");
+  table(trades, p2.trades, [
+    { label: "日期", key: "date", className: "timestamp" },
+    { label: "帳", key: "book", className: "nowrap" },
+    { label: "動作", key: "action", className: "nowrap" },
+    { label: "標的", format: row => [row.code, row.name].filter(Boolean).join(" ") || missing },
+    { label: "價格", key: "price", className: "numeric", format: row => number(row.price, "", false, fixedTwo) },
+    { label: "股數", key: "shares", className: "numeric", format: row => number(row.shares) },
+    { label: "金額", key: "amount", className: "numeric", format: row => number(row.amount) },
+    { label: "原因", key: "reason" },
+    { label: "淨損益", key: "net_pnl", className: "numeric",
+      format: row => Number.isFinite(row.net_pnl) ? number(row.net_pnl, "", true) : "—" },
+  ], "目前無交易紀錄");
+  stack.append(trades);
+  return stack;
+}
+
 function initialize(data) {
   document.querySelector("#generated").textContent = "資料產生時間　" +
     (data.generated_at_taipei ? data.generated_at_taipei + "（台北時間）" : missing);
@@ -423,6 +581,15 @@ function initialize(data) {
     const button = element("button", system?.name ?? "總覽");
     button.type = "button";
     button.addEventListener("click", () => choose(system, button));
+    tabs.append(button);
+  }
+  if (data.period2) {
+    const button = element("button", data.period2.name ?? "台股第二期");
+    button.type = "button";
+    button.addEventListener("click", () => {
+      content.replaceChildren(period2Detail(data.period2));
+      for (const tab of tabs.children) tab.setAttribute("aria-pressed", String(tab === button));
+    });
     tabs.append(button);
   }
   choose(null, tabs.firstChild);
