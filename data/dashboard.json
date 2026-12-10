@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-10 21:48",
+  "generated_at_taipei": "2026-12-10 21:58",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1282,7 +1282,7 @@
       "position_count": 4,
       "status": "持倉中",
       "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-10 21:41",
+      "updated_at_taipei": "2026-12-10 21:57",
       "max_drawdown_pct": null,
       "today_fills_count": 1,
       "trade_count": 1,
@@ -1292,7 +1292,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
@@ -1408,7 +1408,7 @@
       "position_count": 0,
       "status": "空手",
       "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-10 21:41",
+      "updated_at_taipei": "2026-12-10 21:57",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1418,7 +1418,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；traditional: engine/ 檔案與建立帳本時不同（b2309c59a2730d4f → 05528bae6af1ce58），請確認沒有人改規則；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [],
       "fills": [],
