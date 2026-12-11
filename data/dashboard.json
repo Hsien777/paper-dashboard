@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-11 16:33",
+  "generated_at_taipei": "2026-12-11 19:44",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1719,14 +1719,14 @@
     "base_taiex": 38976.81,
     "starting_nav": 1000000,
     "rules": "每檔＝淨值 20%｜停利 +20%｜停損 −5%｜同時最多 2 檔｜主帳 NT$1,000,000",
-    "as_of_date": "2026-12-10",
-    "updated_at_taipei": "2026-12-10 19:38",
+    "as_of_date": "2026-12-11",
+    "updated_at_taipei": "2026-12-11 19:44",
     "filter": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "state": "關",
-      "taiex_close": 38880.12,
-      "taiex_ma20": 39767.33,
-      "gap_pct": -2.23,
+      "taiex_close": 36814.39,
+      "taiex_ma20": 39424.29,
+      "gap_pct": -6.62,
       "detail": "加權收盤在 20 日均線之下，主帳不開新單；影子帳照記"
     },
     "main": {
@@ -1741,38 +1741,11 @@
     "shadow": {
       "id": "shadow",
       "name": "影子帳（不看濾網）",
-      "nav": 995932,
-      "cumulative_pct": -0.41,
-      "cash": 599795.98,
-      "position_count": 2,
-      "positions": [
-        {
-          "code": "1808",
-          "name": "潤隆",
-          "industry": "建材營造",
-          "market": "TWSE",
-          "entry_date": "2026-12-09",
-          "entry": 45.6,
-          "shares": 4385,
-          "last": 44.9,
-          "stop": 43.32,
-          "take": 54.72,
-          "hold_days": 1
-        },
-        {
-          "code": "9933",
-          "name": "中鼎",
-          "industry": "其他",
-          "market": "TWSE",
-          "entry_date": "2026-12-10",
-          "entry": 62.5,
-          "shares": 3188,
-          "last": 62.5,
-          "stop": 59.38,
-          "take": 75,
-          "hold_days": 0
-        }
-      ]
+      "nav": 978109,
+      "cumulative_pct": -2.19,
+      "cash": 978109.47,
+      "position_count": 0,
+      "positions": []
     },
     "nav_comparison": [
       {
@@ -1804,6 +1777,16 @@
         "shadow_pct": -0.41,
         "taiex_close": 38880.12,
         "taiex_pct": -0.25
+      },
+      {
+        "t": "2026-12-11",
+        "filter": "關",
+        "main_nav": 1000000,
+        "main_pct": 0,
+        "shadow_nav": 978109,
+        "shadow_pct": -2.19,
+        "taiex_close": 36814.39,
+        "taiex_pct": -5.55
       }
     ],
     "trades": [
@@ -1838,6 +1821,38 @@
         "hold_days": null,
         "net_pnl": null,
         "note": "訊號日=進場日，收盤價"
+      },
+      {
+        "date": "2026-12-11",
+        "book": "影子帳",
+        "action": "賣出",
+        "code": "1808",
+        "name": "潤隆",
+        "price": 43.32,
+        "shares": 4385,
+        "amount": 189958,
+        "reason": "停損",
+        "stop": 43.32,
+        "take": 54.72,
+        "hold_days": 2,
+        "net_pnl": -10973,
+        "note": "進場日 2026-12-09 @45.60"
+      },
+      {
+        "date": "2026-12-11",
+        "book": "影子帳",
+        "action": "賣出",
+        "code": "9933",
+        "name": "中鼎",
+        "price": 59.38,
+        "shares": 3188,
+        "amount": 189303,
+        "reason": "停損",
+        "stop": 59.38,
+        "take": 75,
+        "hold_days": 1,
+        "net_pnl": -10918,
+        "note": "進場日 2026-12-10 @62.50"
       }
     ]
   }
