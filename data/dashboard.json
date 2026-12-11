@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-10 21:58",
+  "generated_at_taipei": "2026-12-11 08:23",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -691,23 +691,68 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9955.3677,
+      "nav": 9960.8214,
       "starting_nav": 10000,
-      "position_count": 0,
-      "daily_pnl": -2.2135,
-      "cumulative_pnl": -44.6323,
-      "status": "空手",
-      "as_of_date": "2026-12-10",
-      "updated_at_taipei": "2026-12-10 20:23",
-      "drawdown_pct": 1.0792,
+      "position_count": 4,
+      "daily_pnl": 5.4537,
+      "cumulative_pnl": -39.1786,
+      "status": "持倉中",
+      "as_of_date": "2026-12-11",
+      "updated_at_taipei": "2026-12-11 08:23",
+      "drawdown_pct": 1.0251,
       "max_drawdown_pct": 1.3191,
-      "today_fills_count": 16,
+      "today_fills_count": 4,
       "gate": {
         "blocked": false,
         "label": "掃描正常",
         "detail": null
       },
-      "positions": [],
+      "positions": [
+        {
+          "symbol": "XBT",
+          "side": "空",
+          "qty": null,
+          "cost": 47210,
+          "price": null,
+          "unrealized": null,
+          "stop": 50271.01896595,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "ETH",
+          "side": "空",
+          "qty": null,
+          "cost": 1456,
+          "price": null,
+          "unrealized": null,
+          "stop": 1545.18943711,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "ZEC",
+          "side": "多",
+          "qty": null,
+          "cost": 761.38,
+          "price": null,
+          "unrealized": null,
+          "stop": 439.25832912,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "PEPE",
+          "side": "多",
+          "qty": null,
+          "cost": 3.59e-06,
+          "price": null,
+          "unrealized": null,
+          "stop": 2.48e-06,
+          "take": null,
+          "risk_pct": 0.25
+        }
+      ],
       "fills": [
         {
           "time_taipei": "2026-11-30 08:00:00",
@@ -996,6 +1041,42 @@
           "realized": -0.037734,
           "realized_unit": "R",
           "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-11 00:00:00",
+          "symbol": "XBT",
+          "side": "賣",
+          "price": 47210,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-11 00:00:00",
+          "symbol": "ETH",
+          "side": "賣",
+          "price": 1456,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-11 00:00:00",
+          "symbol": "ZEC",
+          "side": "買",
+          "price": 761.38,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-11 00:00:00",
+          "symbol": "PEPE",
+          "side": "買",
+          "price": 3.59e-06,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
         }
       ],
       "nav_series": [
@@ -1266,6 +1347,18 @@
         {
           "t": "2026-12-10 20:00",
           "nav": 9955.3677
+        },
+        {
+          "t": "2026-12-11 00:00",
+          "nav": 9955.3677
+        },
+        {
+          "t": "2026-12-11 04:00",
+          "nav": 9951.1061
+        },
+        {
+          "t": "2026-12-11 08:00",
+          "nav": 9960.8214
         }
       ]
     },
