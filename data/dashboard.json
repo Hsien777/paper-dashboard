@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-11 21:46",
+  "generated_at_taipei": "2026-12-11 22:33",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1403,17 +1403,17 @@
       "name": "海龜 幣圈 C",
       "formal_name": "海龜 C 版（USDT 永續，多空）",
       "currency": "USD",
-      "nav": 96981.1836954376,
+      "nav": 97913.40281333338,
       "starting_nav": 100000,
-      "cash": 98990.37684323611,
-      "daily_pnl": -850.0265,
-      "cumulative_pnl": -3018.8163045624,
+      "cash": 98990.53627563249,
+      "daily_pnl": 932.2191,
+      "cumulative_pnl": -2086.59718666662,
       "position_count": 4,
       "status": "持倉中",
-      "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-11 08:57",
+      "as_of_date": "2026-12-10",
+      "updated_at_taipei": "2026-12-11 22:24",
       "max_drawdown_pct": null,
-      "today_fills_count": 1,
+      "today_fills_count": 0,
       "trade_count": 1,
       "trade_target": 30,
       "money_decimals": 2,
@@ -1421,7 +1421,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "1000PEPEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；AKEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；BNBUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；BTCUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；DOGEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；ETHUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；EVAAUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；HYPEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；NEARUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；SOLUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；XRPUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；ZECUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.56%（不改動已存資料）；TAIEX 改用證交所官方資料補上 2026-12-10（Yahoo 尚未提供）；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "1000PEPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；1000PEPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；AKEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；AKEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BNBUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；BNBUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BTCUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；BTCUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；DOGEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；DOGEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ETHUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；ETHUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；EVAAUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；EVAAUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；HYPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；HYPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；NEARUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；NEARUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；SOLUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；SOLUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；XRPUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；XRPUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ZECUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；ZECUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
@@ -1429,7 +1429,7 @@
           "side": null,
           "qty": 4.4442272,
           "cost": 1321.5089,
-          "price": 1509.29,
+          "price": 1448.67,
           "unrealized": null,
           "stop": 1546.5199,
           "take": null
@@ -1439,7 +1439,7 @@
           "side": null,
           "qty": 88.876249,
           "cost": 55.775098,
-          "price": 64.363,
+          "price": 60.216,
           "unrealized": null,
           "stop": 67.026698,
           "take": null
@@ -1449,7 +1449,7 @@
           "side": null,
           "qty": 121.61086,
           "cost": 0.4027985,
-          "price": 0.4422,
+          "price": 0.4369,
           "unrealized": null,
           "stop": 8.6257485,
           "take": null
@@ -1459,7 +1459,7 @@
           "side": null,
           "qty": 1544.4015,
           "cost": 2.544727,
-          "price": 2.808,
+          "price": 2.618,
           "unrealized": null,
           "stop": 3.192227,
           "take": null
@@ -1496,6 +1496,10 @@
         {
           "t": "2026-12-09",
           "nav": 96981.1837
+        },
+        {
+          "t": "2026-12-10",
+          "nav": 97913.4028
         }
       ],
       "buy_and_hold": {
@@ -1520,6 +1524,10 @@
           {
             "t": "2026-12-09",
             "nav": 110838.9702
+          },
+          {
+            "t": "2026-12-10",
+            "nav": 103141.74
           }
         ]
       }
@@ -1537,7 +1545,7 @@
       "position_count": 1,
       "status": "持倉中",
       "as_of_date": "2026-12-10",
-      "updated_at_taipei": "2026-12-11 08:57",
+      "updated_at_taipei": "2026-12-11 22:24",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1547,7 +1555,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "1000PEPEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；AKEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；BNBUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；BTCUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；DOGEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；ETHUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；EVAAUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；HYPEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；NEARUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；SOLUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；XRPUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；ZECUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.56%（不改動已存資料）；TAIEX 改用證交所官方資料補上 2026-12-10（Yahoo 尚未提供）；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "1000PEPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；1000PEPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；AKEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；AKEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BNBUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；BNBUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BTCUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；BTCUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；DOGEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；DOGEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ETHUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；ETHUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；EVAAUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；EVAAUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；HYPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；HYPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；NEARUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；NEARUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；SOLUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；SOLUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；XRPUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；XRPUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ZECUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-10 日 K；ZECUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
