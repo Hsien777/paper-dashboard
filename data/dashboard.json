@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-11 09:10",
+  "generated_at_taipei": "2026-12-11 12:20",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -703,20 +703,20 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9960.8214,
+      "nav": 9962.9692,
       "starting_nav": 10000,
       "position_count": 4,
-      "daily_pnl": 5.4537,
-      "cumulative_pnl": -39.1786,
+      "daily_pnl": 7.6015,
+      "cumulative_pnl": -37.0308,
       "status": "持倉中",
       "as_of_date": "2026-12-11",
-      "updated_at_taipei": "2026-12-11 08:23",
-      "drawdown_pct": 1.0251,
+      "updated_at_taipei": "2026-12-11 12:19",
+      "drawdown_pct": 1.0037,
       "max_drawdown_pct": 1.3191,
       "today_fills_count": 4,
       "gate": {
         "blocked": false,
-        "label": "掃描正常",
+        "label": "掃描正常，目前沒有卡關",
         "detail": null
       },
       "positions": [
@@ -1371,6 +1371,10 @@
         {
           "t": "2026-12-11 08:00",
           "nav": 9960.8214
+        },
+        {
+          "t": "2026-12-11 12:00",
+          "nav": 9962.9692
         }
       ]
     },
@@ -1387,7 +1391,7 @@
       "position_count": 4,
       "status": "持倉中",
       "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-10 21:57",
+      "updated_at_taipei": "2026-12-11 08:57",
       "max_drawdown_pct": null,
       "today_fills_count": 1,
       "trade_count": 1,
@@ -1397,7 +1401,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "1000PEPEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；AKEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；BNBUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；BTCUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；DOGEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；ETHUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；EVAAUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；HYPEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；NEARUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；SOLUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；XRPUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；ZECUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.56%（不改動已存資料）；TAIEX 改用證交所官方資料補上 2026-12-10（Yahoo 尚未提供）；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
@@ -1505,15 +1509,15 @@
       "name": "海龜 傳統 B",
       "formal_name": "海龜 B 版（黃金、指數、外匯，只做多）",
       "currency": "USD",
-      "nav": 100000,
+      "nav": 99771.89597403373,
       "starting_nav": 100000,
       "cash": 100000,
-      "daily_pnl": 0,
-      "cumulative_pnl": 0,
-      "position_count": 0,
-      "status": "空手",
-      "as_of_date": "2026-12-09",
-      "updated_at_taipei": "2026-12-10 21:57",
+      "daily_pnl": -228.104,
+      "cumulative_pnl": -228.10402596627,
+      "position_count": 1,
+      "status": "持倉中",
+      "as_of_date": "2026-12-10",
+      "updated_at_taipei": "2026-12-11 08:57",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -1523,9 +1527,20 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "1000PEPEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；AKEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；BNBUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；BTCUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；DOGEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；ETHUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；EVAAUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；HYPEUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；NEARUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；SOLUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；XRPUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；ZECUSDT 抓取失敗: https://fapi3.binance.com/fapi/v1/klines HTTP 202 ；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 0.56%（不改動已存資料）；TAIEX 改用證交所官方資料補上 2026-12-10（Yahoo 尚未提供）；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
-      "positions": [],
+      "positions": [
+        {
+          "symbol": "USDJPY",
+          "side": null,
+          "qty": 99042.86,
+          "cost": 161.46501,
+          "price": 161.093994,
+          "unrealized": null,
+          "stop": 159.8348,
+          "take": null
+        }
+      ],
       "fills": [],
       "nav_series": [
         {
@@ -1547,6 +1562,10 @@
         {
           "t": "2026-12-09",
           "nav": 100000
+        },
+        {
+          "t": "2026-12-10",
+          "nav": 99771.896
         }
       ],
       "buy_and_hold": {
@@ -1571,6 +1590,10 @@
           {
             "t": "2026-12-09",
             "nav": 99552.4841
+          },
+          {
+            "t": "2026-12-10",
+            "nav": 98616.558
           }
         ]
       }
