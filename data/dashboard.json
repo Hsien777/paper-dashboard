@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-14 10:38",
+  "generated_at_taipei": "2026-12-14 10:39",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -399,8 +399,8 @@
       "daily_pnl": 0,
       "cumulative_pnl": 0,
       "status": "空手",
-      "as_of_date": "2026-12-11",
-      "updated_at_taipei": "2026-12-11 20:34",
+      "as_of_date": "2026-12-14",
+      "updated_at_taipei": "2026-12-14 10:39",
       "drawdown_pct": 0,
       "max_drawdown_pct": 0,
       "today_fills_count": 0,
@@ -707,6 +707,66 @@
         {
           "t": "2026-12-11 20:00",
           "nav": 10000
+        },
+        {
+          "t": "2026-12-12 00:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-12 04:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-12 08:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-12 12:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-12 16:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-12 20:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-13 00:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-13 04:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-13 08:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-13 12:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-13 16:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-13 20:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-14 00:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-14 04:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-14 08:00",
+          "nav": 10000
         }
       ]
     },
@@ -715,20 +775,20 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9953.5429,
+      "nav": 9940.8202,
       "starting_nav": 10000,
-      "position_count": 4,
-      "daily_pnl": -1.8248,
-      "cumulative_pnl": -46.4571,
+      "position_count": 7,
+      "daily_pnl": 0.0184,
+      "cumulative_pnl": -59.1798,
       "status": "持倉中",
-      "as_of_date": "2026-12-11",
-      "updated_at_taipei": "2026-12-11 20:23",
-      "drawdown_pct": 1.0974,
-      "max_drawdown_pct": 1.3191,
-      "today_fills_count": 4,
+      "as_of_date": "2026-12-14",
+      "updated_at_taipei": "2026-12-14 10:38",
+      "drawdown_pct": 1.2238,
+      "max_drawdown_pct": 1.3963,
+      "today_fills_count": 6,
       "gate": {
         "blocked": false,
-        "label": "掃描正常，目前沒有卡關",
+        "label": "掃描正常",
         "detail": null
       },
       "positions": [
@@ -755,24 +815,57 @@
           "risk_pct": 0.25
         },
         {
-          "symbol": "ZEC",
-          "side": "多",
+          "symbol": "NEAR",
+          "side": "空",
           "qty": null,
-          "cost": 761.38,
+          "cost": 2.4718,
           "price": null,
           "unrealized": null,
-          "stop": 439.25832912,
+          "stop": 2.64360134,
           "take": null,
           "risk_pct": 0.25
         },
         {
-          "symbol": "PEPE",
-          "side": "多",
+          "symbol": "ZEC",
+          "side": "空",
           "qty": null,
-          "cost": 3.59e-06,
+          "cost": 721.98,
           "price": null,
           "unrealized": null,
-          "stop": 2.48e-06,
+          "stop": 1000.26392576,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "NEAR",
+          "side": "空",
+          "qty": null,
+          "cost": 2.51,
+          "price": null,
+          "unrealized": null,
+          "stop": 3.37490171,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "XMR",
+          "side": "多",
+          "qty": null,
+          "cost": 362.14,
+          "price": null,
+          "unrealized": null,
+          "stop": 241.16543789,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "ENA",
+          "side": "多",
+          "qty": null,
+          "cost": 0.10096,
+          "price": null,
+          "unrealized": null,
+          "stop": 0.06700176,
           "take": null,
           "risk_pct": 0.25
         }
@@ -1101,6 +1194,69 @@
           "realized": null,
           "realized_unit": null,
           "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-14 08:00:00",
+          "symbol": "ZEC",
+          "side": "賣",
+          "price": null,
+          "realized": -0.128877,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-14 08:00:00",
+          "symbol": "PEPE",
+          "side": "賣",
+          "price": null,
+          "realized": 0.027071,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-13 08:00:00",
+          "symbol": "NEAR",
+          "side": "賣",
+          "price": 2.4718,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-14 08:00:00",
+          "symbol": "ZEC",
+          "side": "賣",
+          "price": 721.98,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-14 08:00:00",
+          "symbol": "NEAR",
+          "side": "賣",
+          "price": 2.51,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-14 08:00:00",
+          "symbol": "XMR",
+          "side": "買",
+          "price": 362.14,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-14 08:00:00",
+          "symbol": "ENA",
+          "side": "買",
+          "price": 0.10096,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
         }
       ],
       "nav_series": [
@@ -1395,6 +1551,66 @@
         {
           "t": "2026-12-11 20:00",
           "nav": 9953.5429
+        },
+        {
+          "t": "2026-12-12 00:00",
+          "nav": 9958.8346
+        },
+        {
+          "t": "2026-12-12 04:00",
+          "nav": 9959.6882
+        },
+        {
+          "t": "2026-12-12 08:00",
+          "nav": 9956.6275
+        },
+        {
+          "t": "2026-12-12 12:00",
+          "nav": 9952.0508
+        },
+        {
+          "t": "2026-12-12 16:00",
+          "nav": 9952.3636
+        },
+        {
+          "t": "2026-12-12 20:00",
+          "nav": 9949.5495
+        },
+        {
+          "t": "2026-12-13 00:00",
+          "nav": 9942.769
+        },
+        {
+          "t": "2026-12-13 04:00",
+          "nav": 9945.0553
+        },
+        {
+          "t": "2026-12-13 08:00",
+          "nav": 9946.921
+        },
+        {
+          "t": "2026-12-13 12:00",
+          "nav": 9941.5482
+        },
+        {
+          "t": "2026-12-13 16:00",
+          "nav": 9923.4617
+        },
+        {
+          "t": "2026-12-13 20:00",
+          "nav": 9940.8018
+        },
+        {
+          "t": "2026-12-14 00:00",
+          "nav": 9934.7585
+        },
+        {
+          "t": "2026-12-14 04:00",
+          "nav": 9935.2192
+        },
+        {
+          "t": "2026-12-14 08:00",
+          "nav": 9940.8202
         }
       ]
     },
