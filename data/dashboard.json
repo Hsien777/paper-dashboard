@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-16 21:40",
+  "generated_at_taipei": "2026-12-17 08:18",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -835,15 +835,15 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 10061.5027,
+      "nav": 10039.2341,
       "starting_nav": 10000,
       "position_count": 8,
-      "daily_pnl": 31.8917,
-      "cumulative_pnl": 61.5027,
+      "daily_pnl": -22.2686,
+      "cumulative_pnl": 39.2341,
       "status": "持倉中",
-      "as_of_date": "2026-12-16",
-      "updated_at_taipei": "2026-12-16 20:18",
-      "drawdown_pct": 0.0246,
+      "as_of_date": "2026-12-17",
+      "updated_at_taipei": "2026-12-17 08:18",
+      "drawdown_pct": 0.6541,
       "max_drawdown_pct": 1.3963,
       "today_fills_count": 0,
       "gate": {
@@ -1751,6 +1751,18 @@
         {
           "t": "2026-12-16 20:00",
           "nav": 10061.5027
+        },
+        {
+          "t": "2026-12-17 00:00",
+          "nav": 10105.3292
+        },
+        {
+          "t": "2026-12-17 04:00",
+          "nav": 10066.3163
+        },
+        {
+          "t": "2026-12-17 08:00",
+          "nav": 10039.2341
         }
       ]
     },
