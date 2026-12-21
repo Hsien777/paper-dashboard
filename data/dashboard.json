@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-21 16:33",
+  "generated_at_taipei": "2026-12-21 18:22",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -2063,17 +2063,17 @@
       "name": "海龜 幣圈 C",
       "formal_name": "海龜 C 版（USDT 永續，多空）",
       "currency": "USD",
-      "nav": 97680.55688012921,
+      "nav": 97742.58560909545,
       "starting_nav": 100000,
-      "cash": 97195.40296812804,
-      "daily_pnl": 8.9092,
-      "cumulative_pnl": -2319.44311987079,
+      "cash": 97196.76188047549,
+      "daily_pnl": 62.0287,
+      "cumulative_pnl": -2257.41439090455,
       "position_count": 4,
       "status": "持倉中",
-      "as_of_date": "2026-12-19",
-      "updated_at_taipei": "2026-12-21 08:57",
+      "as_of_date": "2026-12-20",
+      "updated_at_taipei": "2026-12-21 18:14",
       "max_drawdown_pct": null,
-      "today_fills_count": 1,
+      "today_fills_count": 0,
       "trade_count": 3,
       "trade_target": 30,
       "money_decimals": 2,
@@ -2081,7 +2081,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "1000PEPEUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；AKEUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；BNBUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；BTCUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；DOGEUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；ETHUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；EVAAUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；HYPEUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；NEARUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；SOLUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；XRPUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；ZECUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 1.90%（不改動已存資料）；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "1000PEPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；1000PEPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；AKEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；AKEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BNBUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；BNBUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BTCUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；BTCUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；DOGEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；DOGEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ETHUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；ETHUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；EVAAUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；EVAAUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；HYPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；HYPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；NEARUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；NEARUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；SOLUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；SOLUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；XRPUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；XRPUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ZECUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；ZECUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
@@ -2089,7 +2089,7 @@
           "side": null,
           "qty": 121.61086,
           "cost": 0.4027985,
-          "price": 0.5183,
+          "price": 0.4728,
           "unrealized": null,
           "stop": 8.6257485,
           "take": null
@@ -2099,7 +2099,7 @@
           "side": null,
           "qty": 1544.4015,
           "cost": 2.544727,
-          "price": 2.427,
+          "price": 2.319,
           "unrealized": null,
           "stop": 3.192227,
           "take": null
@@ -2109,7 +2109,7 @@
           "side": null,
           "qty": 5.1842928,
           "cost": 662.15876,
-          "price": 680.68,
+          "price": 667.48,
           "unrealized": null,
           "stop": 850.93975,
           "take": null
@@ -2119,7 +2119,7 @@
           "side": null,
           "qty": 1571479.1,
           "cost": 0.0038709345,
-          "price": 0.004134,
+          "price": 0.0040194,
           "unrealized": null,
           "stop": 0.0032441845,
           "take": null
@@ -2214,6 +2214,10 @@
         {
           "t": "2026-12-19",
           "nav": 97680.5569
+        },
+        {
+          "t": "2026-12-20",
+          "nav": 97742.5856
         }
       ],
       "buy_and_hold": {
@@ -2278,6 +2282,10 @@
           {
             "t": "2026-12-19",
             "nav": 103478.41
+          },
+          {
+            "t": "2026-12-20",
+            "nav": 102074.7755
           }
         ]
       }
@@ -2295,7 +2303,7 @@
       "position_count": 2,
       "status": "持倉中",
       "as_of_date": "2026-12-20",
-      "updated_at_taipei": "2026-12-21 08:57",
+      "updated_at_taipei": "2026-12-21 18:14",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -2305,7 +2313,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "1000PEPEUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；AKEUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；BNBUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；BTCUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；DOGEUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；ETHUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；EVAAUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；HYPEUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；NEARUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；SOLUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；XRPUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；ZECUSDT data.binance.vision 尚無 ['2026-12-20'] 的日 K（未發布），不補、不推估；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 1.90%（不改動已存資料）；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "1000PEPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；1000PEPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；AKEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；AKEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BNBUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；BNBUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BTCUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；BTCUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；DOGEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；DOGEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ETHUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；ETHUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；EVAAUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；EVAAUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；HYPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；HYPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；NEARUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；NEARUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；SOLUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；SOLUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；XRPUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；XRPUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ZECUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-20 日 K；ZECUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
