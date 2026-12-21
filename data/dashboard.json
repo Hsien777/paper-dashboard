@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-21 08:11",
+  "generated_at_taipei": "2026-12-21 08:20",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -883,45 +883,23 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9985.9576,
+      "nav": 9966.9386,
       "starting_nav": 10000,
-      "position_count": 9,
-      "daily_pnl": -8.9064,
-      "cumulative_pnl": -14.0424,
+      "position_count": 8,
+      "daily_pnl": 1.4274,
+      "cumulative_pnl": -33.0614,
       "status": "持倉中",
-      "as_of_date": "2026-12-18",
-      "updated_at_taipei": "2026-12-18 20:23",
-      "drawdown_pct": 1.1813,
-      "max_drawdown_pct": 1.3963,
-      "today_fills_count": 2,
+      "as_of_date": "2026-12-21",
+      "updated_at_taipei": "2026-12-21 08:19",
+      "drawdown_pct": 1.3695,
+      "max_drawdown_pct": 1.5574,
+      "today_fills_count": 3,
       "gate": {
         "blocked": false,
-        "label": "掃描正常，目前沒有卡關",
+        "label": "掃描正常",
         "detail": null
       },
       "positions": [
-        {
-          "symbol": "XBT",
-          "side": "空",
-          "qty": null,
-          "cost": 47210,
-          "price": null,
-          "unrealized": null,
-          "stop": 50271.01896595,
-          "take": null,
-          "risk_pct": 0.25
-        },
-        {
-          "symbol": "ETH",
-          "side": "空",
-          "qty": null,
-          "cost": 1456,
-          "price": null,
-          "unrealized": null,
-          "stop": 1545.18943711,
-          "take": null,
-          "risk_pct": 0.25
-        },
         {
           "symbol": "NEAR",
           "side": "空",
@@ -956,17 +934,6 @@
           "risk_pct": 0.25
         },
         {
-          "symbol": "XMR",
-          "side": "多",
-          "qty": null,
-          "cost": 362.14,
-          "price": null,
-          "unrealized": null,
-          "stop": 241.16543789,
-          "take": null,
-          "risk_pct": 0.25
-        },
-        {
           "symbol": "ENA",
           "side": "多",
           "qty": null,
@@ -996,6 +963,28 @@
           "price": null,
           "unrealized": null,
           "stop": 0.10879411,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "TAO",
+          "side": "多",
+          "qty": null,
+          "cost": 169.41,
+          "price": null,
+          "unrealized": null,
+          "stop": 130.82907482,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "ONDO",
+          "side": "空",
+          "qty": null,
+          "cost": 0.1879,
+          "price": null,
+          "unrealized": null,
+          "stop": 0.24417722,
           "take": null,
           "risk_pct": 0.25
         }
@@ -1420,6 +1409,51 @@
           "symbol": "ENA",
           "side": "買",
           "price": 0.1172,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-19 10:00:00",
+          "symbol": "XBT",
+          "side": "買",
+          "price": null,
+          "realized": -1.036843,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-19 10:00:00",
+          "symbol": "ETH",
+          "side": "買",
+          "price": null,
+          "realized": -0.984157,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-21 08:00:00",
+          "symbol": "XMR",
+          "side": "賣",
+          "price": null,
+          "realized": 0.146122,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-21 08:00:00",
+          "symbol": "TAO",
+          "side": "買",
+          "price": 169.41,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-21 08:00:00",
+          "symbol": "ONDO",
+          "side": "賣",
+          "price": 0.1879,
           "realized": null,
           "realized_unit": null,
           "kind": "開倉"
@@ -1885,6 +1919,66 @@
         {
           "t": "2026-12-18 20:00",
           "nav": 9985.9576
+        },
+        {
+          "t": "2026-12-19 00:00",
+          "nav": 9956.6547
+        },
+        {
+          "t": "2026-12-19 04:00",
+          "nav": 9958.0586
+        },
+        {
+          "t": "2026-12-19 08:00",
+          "nav": 9978.2866
+        },
+        {
+          "t": "2026-12-19 12:00",
+          "nav": 9947.9465
+        },
+        {
+          "t": "2026-12-19 16:00",
+          "nav": 9960.2075
+        },
+        {
+          "t": "2026-12-19 20:00",
+          "nav": 9955.5212
+        },
+        {
+          "t": "2026-12-20 00:00",
+          "nav": 9969.9789
+        },
+        {
+          "t": "2026-12-20 04:00",
+          "nav": 9974.1829
+        },
+        {
+          "t": "2026-12-20 08:00",
+          "nav": 9987.5769
+        },
+        {
+          "t": "2026-12-20 12:00",
+          "nav": 9979.0272
+        },
+        {
+          "t": "2026-12-20 16:00",
+          "nav": 9970.8106
+        },
+        {
+          "t": "2026-12-20 20:00",
+          "nav": 9965.5112
+        },
+        {
+          "t": "2026-12-21 00:00",
+          "nav": 9972.3234
+        },
+        {
+          "t": "2026-12-21 04:00",
+          "nav": 9978.2844
+        },
+        {
+          "t": "2026-12-21 08:00",
+          "nav": 9966.9386
         }
       ]
     },
