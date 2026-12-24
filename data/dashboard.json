@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-24 12:22",
+  "generated_at_taipei": "2026-12-24 12:34",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -400,7 +400,7 @@
       "cumulative_pnl": 0,
       "status": "空手",
       "as_of_date": "2026-12-24",
-      "updated_at_taipei": "2026-12-24 08:32",
+      "updated_at_taipei": "2026-12-24 12:34",
       "drawdown_pct": 0,
       "max_drawdown_pct": 0,
       "today_fills_count": 0,
@@ -1006,6 +1006,10 @@
         },
         {
           "t": "2026-12-24 08:00",
+          "nav": 10000
+        },
+        {
+          "t": "2026-12-24 12:00",
           "nav": 10000
         }
       ]
@@ -2217,7 +2221,7 @@
       "currency": "USD",
       "nav": 98099.75371112528,
       "starting_nav": 100000,
-      "cash": 97197.03601761477,
+      "cash": 95750.41440482714,
       "daily_pnl": 357.1681,
       "cumulative_pnl": -1900.24628887472,
       "position_count": 4,
@@ -2241,7 +2245,7 @@
           "side": null,
           "qty": 121.61086,
           "cost": 0.4027985,
-          "price": 0.4533,
+          "price": 0.466,
           "unrealized": null,
           "stop": 8.6257485,
           "take": null
@@ -2251,7 +2255,7 @@
           "side": null,
           "qty": 1544.4015,
           "cost": 2.544727,
-          "price": 2.176,
+          "price": 2.241,
           "unrealized": null,
           "stop": 3.192227,
           "take": null
@@ -2261,7 +2265,7 @@
           "side": null,
           "qty": 5.1842928,
           "cost": 662.15876,
-          "price": 610.08,
+          "price": 782.91,
           "unrealized": null,
           "stop": 850.93975,
           "take": null
@@ -2271,7 +2275,7 @@
           "side": null,
           "qty": 1571479.1,
           "cost": 0.0038709345,
-          "price": 0.0039151,
+          "price": 0.0040134,
           "unrealized": null,
           "stop": 0.0032441845,
           "take": null
