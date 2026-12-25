@@ -228,52 +228,106 @@ function renderChart(section, series, label, {
   }
 }
 
-function period2Overview(p2) {
-  const section = panel("台股第二期（" + (p2.start_date ?? missing) + " 起）");
-  const filter = p2.filter;
-  const grid = element("div", undefined, "highlights p2-overview");
-  const items = [
-    ["tw_p2_main", "大盤濾網", (filter?.state ?? missing) + (filter?.date ? "（" + filter.date + "）" : ""),
-      filter ? "加權 " + number(filter.taiex_close, "", false, fixedTwo) + "，20 日均線 " +
-        number(filter.taiex_ma20, "", false, fixedTwo) + "（" + pctSigned(filter.gap_pct) + "）" : null],
-    ["tw_p2_main", p2.main?.name ?? "主帳", "淨值 NT$ " + number(p2.main?.nav),
-      "累積 " + pctSigned(p2.main?.cumulative_pct) + "　持倉 " + number(p2.main?.position_count, " 檔")],
-    ["tw_p2_shadow", p2.shadow?.name ?? "影子帳", "淨值 NT$ " + number(p2.shadow?.nav),
-      "累積 " + pctSigned(p2.shadow?.cumulative_pct) + "　持倉 " + number(p2.shadow?.position_count, " 檔")],
+function period2OverviewCard(p2, book, colorId, title) {
+  const node = markSeries(element("article", undefined, "panel card"), colorId);
+  const count = book?.position_count;
+  const head = element("div", undefined, "card-head");
+  head.append(element("h2", title), element("span",
+    count == null ? missing : count > 0 ? "持倉中" : "空手",
+    "status" + (count > 0 ? " active" : "")));
+  const metrics = element("dl", undefined, "metrics");
+  const filterState = p2?.filter?.state;
+  const rows = [
+    ["淨值", Number.isFinite(book?.nav) ? "NT$ " + numberFormat.format(book.nav) : missing, ""],
+    ["累積報酬", pctSigned(book?.cumulative_pct), toneOf(book?.cumulative_pct)],
+    ["持倉數", number(count, " 檔"), ""],
+    ["大盤濾網", filterState ? filterState : missing, ""],
+    ["資料日期", p2?.as_of_date ?? missing, ""],
   ];
-  const last = p2.nav_comparison?.[p2.nav_comparison.length - 1];
-  items.push(["tw_p2_taiex", "加權指數", "收盤 " + number(last?.taiex_close, "", false, fixedTwo),
-    "累積 " + pctSigned(last?.taiex_pct) + "（自 " + (p2.base_date ?? missing) + "）"]);
-  for (const [color, title, line1, line2] of items) {
-    const item = markSeries(element("article", undefined, "highlight"), color);
-    item.append(element("h3", title), element("p", line1));
-    if (line2) item.append(element("p", line2, "secondary"));
-    grid.append(item);
+  for (const [label, value, tone] of rows) {
+    const metric = element("div");
+    metric.append(element("dt", label), element("dd", value, tone));
+    metrics.append(metric);
   }
-  section.append(grid, element("p", "資料日期 " + (p2.as_of_date ?? missing) + "　｜　最後更新 " +
-    (p2.updated_at_taipei ? p2.updated_at_taipei + "（台北時間）" : missing) + "　｜　詳見「台股第二期」分頁", "secondary"));
-  return section;
+  const updated = p2?.updated_at_taipei ? p2.updated_at_taipei + "（台北時間）" : missing;
+  node.append(head, metrics, element("p", "最後更新　" + updated, "secondary"));
+  return node;
+}
+
+function period2IndexRows(rows, navKey, pctKey) {
+  if (!Array.isArray(rows)) return [];
+  const base = rows.find(row => row?.t && Number.isFinite(row[navKey]))?.[navKey];
+  return rows.map(row => {
+    let value = null;
+    if (base && Number.isFinite(row?.[navKey])) value = row[navKey] / base * 100;
+    else if (Number.isFinite(row?.[pctKey])) value = 100 + row[pctKey];
+    return { t: row?.t, value };
+  });
+}
+
+function period2Highlight(p2) {
+  const item = markSeries(element("article", undefined, "highlight"), "tw_p2_main");
+  const filter = p2 && typeof p2 === "object" ? p2.filter : null;
+  const state = filter?.state;
+  const stateText = state === "開" || state === "關" ? "大盤濾網" + state : "大盤濾網 " + (state || missing);
+  item.append(
+    element("h3", "台股第二期"),
+    element("p", "資料日期 " + (p2?.as_of_date ?? missing) + "　" + stateText, state === "關" ? "blocked" : ""),
+    element("p", "主帳持倉 " + number(p2?.main?.position_count, " 檔") +
+      "　影子帳持倉 " + number(p2?.shadow?.position_count, " 檔")),
+  );
+  const details = [];
+  if (filter && typeof filter === "object") {
+    if (filter.date) details.push(filter.date);
+    details.push("加權收盤 " + number(filter.taiex_close, "", false, fixedTwo) +
+      "　20 日均線 " + number(filter.taiex_ma20, "", false, fixedTwo) +
+      "（" + pctSigned(filter.gap_pct) + "）");
+    if (filter.detail) details.push(filter.detail);
+  }
+  if (details.length) item.append(element("p", details.join("　"), "secondary"));
+  return item;
 }
 
 function overview(data) {
   const stack = element("div", undefined, "stack");
+  const systems = Array.isArray(data?.systems) ? data.systems : [];
+  const overviewSystems = systems.filter(system => system?.id !== "tw");
+  const p2 = data?.period2 && typeof data.period2 === "object" ? data.period2 : null;
   const cards = element("div", undefined, "cards");
-  cards.append(...data.systems.map(card));
+  if (p2) {
+    cards.append(
+      period2OverviewCard(p2, p2.main, "tw_p2_main", "台股第二期｜主帳"),
+      period2OverviewCard(p2, p2.shadow, "tw_p2_shadow", "台股第二期｜影子帳"),
+    );
+  }
+  cards.append(...overviewSystems.map(card));
   const chart = panel("合併淨值曲線");
-  const series = data.systems.map(system => ({
+  const series = overviewSystems.map(system => ({
     id: system.id, name: system.name, rows: normalized(system.nav_series, "nav"),
   }));
-  series.push({ id: "benchmark", name: data.benchmark.name,
-    rows: normalized(data.benchmark.series, "close"), dashed: true });
-  const comparisons = [
-    { name: "台股 vs 加權", ids: ["tw", "benchmark"], note: "以期間起點為 100；虛線為加權指數" },
+  if (data?.benchmark) {
+    series.push({ id: "benchmark", name: data.benchmark.name ?? "加權指數",
+      rows: normalized(data.benchmark.series, "close"), dashed: true });
+  }
+  const comparisons = [];
+  if (p2) {
+    const rows = Array.isArray(p2.nav_comparison) ? p2.nav_comparison : [];
+    series.push(
+      { id: "tw_p2_main", name: "台股第二期｜主帳", rows: period2IndexRows(rows, "main_nav", "main_pct") },
+      { id: "tw_p2_shadow", name: "台股第二期｜影子帳", rows: period2IndexRows(rows, "shadow_nav", "shadow_pct") },
+      { id: "tw_p2_taiex", name: "加權指數", dashed: true, rows: period2IndexRows(rows, "taiex_close", "taiex_pct") },
+    );
+    comparisons.push({ name: "台股第二期 vs 加權", ids: ["tw_p2_main", "tw_p2_shadow", "tw_p2_taiex"],
+      note: "以期間起點為 100；虛線為加權指數" });
+  }
+  comparisons.push(
     { name: "S2.0 vs v2", ids: ["s2", "v2"], note: "以期間起點為 100", showTime: true, adaptiveTicks: true },
-  ];
+  );
   for (const [id, name] of [
     ["turtle_crypto", "海龜 幣圈 vs 買進持有"],
     ["turtle_traditional", "海龜 傳統 vs 買進持有"],
   ]) {
-    const system = data.systems.find(item => item.id === id);
+    const system = systems.find(item => item.id === id);
     if (!system) continue;
     const benchmark = buyAndHoldLine(system, rows => normalized(rows, "nav"));
     series.push(benchmark);
@@ -298,23 +352,23 @@ function overview(data) {
     controls.append(button);
   }
   chart.append(controls, plot);
-  chooseComparison(comparisons[0], controls.firstChild);
+  if (comparisons.length) chooseComparison(comparisons[0], controls.firstChild);
   const highlights = panel("今日重點與卡關狀態");
   const grid = element("div", undefined, "highlights");
-  for (const system of data.systems) {
+  if (p2) grid.append(period2Highlight(p2));
+  for (const system of overviewSystems) {
     const item = markSeries(element("article", undefined, "highlight"), system.id);
     const count = system.today_fills_count;
     const fills = count === 0 ? "無成交" : count == null ? missing : number(count, " 筆成交");
     item.append(element("h3", system.name),
       element("p", (system.as_of_date ?? missing) + "　" + fills),
-      element("p", system.gate.label ?? missing, system.gate.blocked ? "blocked" : ""));
-    if (system.gate.detail) item.append(element("p", system.gate.detail, "secondary"));
-    if (system.gate.blocked && !system.gate.detail) item.append(element("p", missing, "secondary"));
+      element("p", system.gate?.label ?? missing, system.gate?.blocked ? "blocked" : ""));
+    if (system.gate?.detail) item.append(element("p", system.gate.detail, "secondary"));
+    if (system.gate?.blocked && !system.gate?.detail) item.append(element("p", missing, "secondary"));
     grid.append(item);
   }
   highlights.append(grid);
   stack.append(cards, chart, highlights);
-  if (data.period2) stack.append(period2Overview(data.period2));
   return stack;
 }
 
