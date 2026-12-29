@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-29 10:17",
+  "generated_at_taipei": "2026-12-29 12:22",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1135,20 +1135,20 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9915.2643,
+      "nav": 9906.1178,
       "starting_nav": 10000,
-      "position_count": 10,
-      "daily_pnl": -17.8029,
-      "cumulative_pnl": -84.7357,
+      "position_count": 11,
+      "daily_pnl": -26.9494,
+      "cumulative_pnl": -93.8822,
       "status": "持倉中",
       "as_of_date": "2026-12-29",
-      "updated_at_taipei": "2026-12-29 08:19",
-      "drawdown_pct": 1.8808,
-      "max_drawdown_pct": 1.8808,
-      "today_fills_count": 0,
+      "updated_at_taipei": "2026-12-29 12:21",
+      "drawdown_pct": 1.9713,
+      "max_drawdown_pct": 1.9713,
+      "today_fills_count": 1,
       "gate": {
         "blocked": false,
-        "label": "掃描正常，目前沒有卡關",
+        "label": "掃描正常",
         "detail": null
       },
       "positions": [
@@ -1259,6 +1259,17 @@
           "price": null,
           "unrealized": null,
           "stop": 0.11334645,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "UNI",
+          "side": "多",
+          "qty": null,
+          "cost": 4.829,
+          "price": null,
+          "unrealized": null,
+          "stop": 4.5734459,
           "take": null,
           "risk_pct": 0.25
         }
@@ -1836,6 +1847,15 @@
           "symbol": "XLM",
           "side": "賣",
           "price": 0.10975,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-29 12:00:00",
+          "symbol": "UNI",
+          "side": "買",
+          "price": 4.829,
           "realized": null,
           "realized_unit": null,
           "kind": "開倉"
@@ -2553,6 +2573,10 @@
         {
           "t": "2026-12-29 08:00",
           "nav": 9915.2643
+        },
+        {
+          "t": "2026-12-29 12:00",
+          "nav": 9906.1178
         }
       ]
     },
