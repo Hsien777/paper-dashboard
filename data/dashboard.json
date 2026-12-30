@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-30 19:40",
+  "generated_at_taipei": "2026-12-30 20:17",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1167,34 +1167,23 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9907.9399,
+      "nav": 9890.922,
       "starting_nav": 10000,
-      "position_count": 10,
-      "daily_pnl": -1.2705,
-      "cumulative_pnl": -92.0601,
+      "position_count": 9,
+      "daily_pnl": -18.2884,
+      "cumulative_pnl": -109.078,
       "status": "持倉中",
       "as_of_date": "2026-12-30",
-      "updated_at_taipei": "2026-12-30 16:25",
-      "drawdown_pct": 1.9533,
+      "updated_at_taipei": "2026-12-30 20:16",
+      "drawdown_pct": 2.1217,
       "max_drawdown_pct": 2.3619,
-      "today_fills_count": 3,
+      "today_fills_count": 4,
       "gate": {
         "blocked": false,
-        "label": "掃描正常，目前沒有卡關",
+        "label": "掃描正常",
         "detail": null
       },
       "positions": [
-        {
-          "symbol": "NEAR",
-          "side": "空",
-          "qty": null,
-          "cost": 2.4718,
-          "price": null,
-          "unrealized": null,
-          "stop": 2.64360134,
-          "take": null,
-          "risk_pct": 0.25
-        },
         {
           "symbol": "ENA",
           "side": "多",
@@ -1907,6 +1896,15 @@
           "realized": null,
           "realized_unit": null,
           "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-30 18:00:00",
+          "symbol": "NEAR",
+          "side": "買",
+          "price": null,
+          "realized": 0.312769,
+          "realized_unit": "R",
+          "kind": "平倉"
         }
       ],
       "nav_series": [
@@ -2653,6 +2651,10 @@
         {
           "t": "2026-12-30 16:00",
           "nav": 9907.9399
+        },
+        {
+          "t": "2026-12-30 20:00",
+          "nav": 9890.922
         }
       ]
     },
