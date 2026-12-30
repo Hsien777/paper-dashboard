@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-30 16:33",
+  "generated_at_taipei": "2026-12-30 19:40",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -3338,23 +3338,23 @@
     "base_taiex": 38976.81,
     "starting_nav": 1000000,
     "rules": "每檔＝淨值 20%｜停利 +20%｜停損 −5%｜同時最多 2 檔｜主帳 NT$1,000,000",
-    "as_of_date": "2026-12-29",
-    "updated_at_taipei": "2026-12-29 19:44",
+    "as_of_date": "2026-12-30",
+    "updated_at_taipei": "2026-12-30 19:40",
     "filter": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "state": "開",
-      "taiex_close": 38774.44,
-      "taiex_ma20": 38741.75,
-      "gap_pct": 0.08,
+      "taiex_close": 39075.91,
+      "taiex_ma20": 38618.54,
+      "gap_pct": 1.18,
       "detail": "加權收盤在 20 日均線之上，主帳可開新單"
     },
     "main": {
       "id": "main",
       "name": "主帳（有濾網）",
-      "nav": 999500,
-      "cumulative_pct": -0.05,
-      "cash": 799602.26,
-      "position_count": 1,
+      "nav": 997427,
+      "cumulative_pct": -0.26,
+      "cash": 599540.35,
+      "position_count": 2,
       "positions": [
         {
           "code": "3005",
@@ -3364,9 +3364,22 @@
           "entry_date": "2026-12-29",
           "entry": 127,
           "shares": 1574,
-          "last": 127,
+          "last": 126,
           "stop": 120.65,
           "take": 152.4,
+          "hold_days": 1
+        },
+        {
+          "code": "3045",
+          "name": "台灣大",
+          "industry": "通信網路",
+          "market": "TWSE",
+          "entry_date": "2026-12-30",
+          "entry": 129,
+          "shares": 1547,
+          "last": 129,
+          "stop": 122.55,
+          "take": 154.8,
           "hold_days": 0
         }
       ]
@@ -3374,24 +3387,11 @@
     "shadow": {
       "id": "shadow",
       "name": "影子帳（不看濾網）",
-      "nav": 962924,
-      "cumulative_pct": -3.71,
-      "cash": 575217.5,
+      "nav": 963831,
+      "cumulative_pct": -3.62,
+      "cash": 579834.24,
       "position_count": 2,
       "positions": [
-        {
-          "code": "2412",
-          "name": "中華電",
-          "industry": "通信網路",
-          "market": "TWSE",
-          "entry_date": "2026-12-15",
-          "entry": 172.5,
-          "shares": 1134,
-          "last": 172,
-          "stop": 163.88,
-          "take": 207,
-          "hold_days": 9
-        },
         {
           "code": "3005",
           "name": "神基",
@@ -3400,9 +3400,22 @@
           "entry_date": "2026-12-29",
           "entry": 127,
           "shares": 1517,
-          "last": 127,
+          "last": 126,
           "stop": 120.65,
           "take": 152.4,
+          "hold_days": 1
+        },
+        {
+          "code": "3045",
+          "name": "台灣大",
+          "industry": "通信網路",
+          "market": "TWSE",
+          "entry_date": "2026-12-30",
+          "entry": 129,
+          "shares": 1495,
+          "last": 129,
+          "stop": 122.55,
+          "take": 154.8,
           "hold_days": 0
         }
       ]
@@ -3557,6 +3570,16 @@
         "shadow_pct": -3.71,
         "taiex_close": 38774.44,
         "taiex_pct": -0.52
+      },
+      {
+        "t": "2026-12-30",
+        "filter": "開",
+        "main_nav": 997427,
+        "main_pct": -0.26,
+        "shadow_nav": 963831,
+        "shadow_pct": -3.62,
+        "taiex_close": 39075.91,
+        "taiex_pct": 0.25
       }
     ],
     "trades": [
@@ -3700,6 +3723,54 @@
         "reason": "五關訊號(濾網開)",
         "stop": 120.65,
         "take": 152.4,
+        "hold_days": null,
+        "net_pnl": null,
+        "note": "訊號日=進場日，收盤價"
+      },
+      {
+        "date": "2026-12-30",
+        "book": "主帳",
+        "action": "買進",
+        "code": "3045",
+        "name": "台灣大",
+        "price": 129,
+        "shares": 1547,
+        "amount": 199563,
+        "reason": "五關訊號(濾網開)",
+        "stop": 122.55,
+        "take": 154.8,
+        "hold_days": null,
+        "net_pnl": null,
+        "note": "訊號日=進場日，收盤價"
+      },
+      {
+        "date": "2026-12-30",
+        "book": "影子帳",
+        "action": "賣出",
+        "code": "2412",
+        "name": "中華電",
+        "price": 175,
+        "shares": 1134,
+        "amount": 198450,
+        "reason": "時間到(第10個交易日收盤)",
+        "stop": 163.88,
+        "take": 207,
+        "hold_days": 10,
+        "net_pnl": 1850,
+        "note": "進場日 2026-12-15 @172.50"
+      },
+      {
+        "date": "2026-12-30",
+        "book": "影子帳",
+        "action": "買進",
+        "code": "3045",
+        "name": "台灣大",
+        "price": 129,
+        "shares": 1495,
+        "amount": 192855,
+        "reason": "五關訊號(濾網開)",
+        "stop": 122.55,
+        "take": 154.8,
         "hold_days": null,
         "net_pnl": null,
         "note": "訊號日=進場日，收盤價"
