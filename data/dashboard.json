@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-29 21:38",
+  "generated_at_taipei": "2026-12-30 08:18",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1147,20 +1147,20 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9909.2104,
+      "nav": 9873.7122,
       "starting_nav": 10000,
-      "position_count": 11,
-      "daily_pnl": -23.8568,
-      "cumulative_pnl": -90.7896,
+      "position_count": 10,
+      "daily_pnl": -35.4982,
+      "cumulative_pnl": -126.2878,
       "status": "持倉中",
-      "as_of_date": "2026-12-29",
-      "updated_at_taipei": "2026-12-29 20:16",
-      "drawdown_pct": 1.9407,
-      "max_drawdown_pct": 2.0128,
-      "today_fills_count": 1,
+      "as_of_date": "2026-12-30",
+      "updated_at_taipei": "2026-12-30 08:17",
+      "drawdown_pct": 2.292,
+      "max_drawdown_pct": 2.3619,
+      "today_fills_count": 3,
       "gate": {
         "blocked": false,
-        "label": "掃描正常，目前沒有卡關",
+        "label": "掃描正常",
         "detail": null
       },
       "positions": [
@@ -1205,17 +1205,6 @@
           "price": null,
           "unrealized": null,
           "stop": 0.24417722,
-          "take": null,
-          "risk_pct": 0.25
-        },
-        {
-          "symbol": "HYPE",
-          "side": "多",
-          "qty": null,
-          "cost": 68.486,
-          "price": null,
-          "unrealized": null,
-          "stop": 64.7753947,
           "take": null,
           "risk_pct": 0.25
         },
@@ -1275,13 +1264,13 @@
           "risk_pct": 0.25
         },
         {
-          "symbol": "UNI",
+          "symbol": "ZEC",
           "side": "多",
           "qty": null,
-          "cost": 4.829,
+          "cost": 849.07,
           "price": null,
           "unrealized": null,
-          "stop": 4.5734459,
+          "stop": 800.26190122,
           "take": null,
           "risk_pct": 0.25
         }
@@ -1868,6 +1857,33 @@
           "symbol": "UNI",
           "side": "買",
           "price": 4.829,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-30 02:00:00",
+          "symbol": "HYPE",
+          "side": "賣",
+          "price": null,
+          "realized": -1.062022,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-30 02:00:00",
+          "symbol": "UNI",
+          "side": "賣",
+          "price": null,
+          "realized": -1.036991,
+          "realized_unit": "R",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-30 00:00:00",
+          "symbol": "ZEC",
+          "side": "買",
+          "price": 849.07,
           "realized": null,
           "realized_unit": null,
           "kind": "開倉"
@@ -2597,6 +2613,18 @@
         {
           "t": "2026-12-29 20:00",
           "nav": 9909.2104
+        },
+        {
+          "t": "2026-12-30 00:00",
+          "nav": 9916.2028
+        },
+        {
+          "t": "2026-12-30 04:00",
+          "nav": 9866.6541
+        },
+        {
+          "t": "2026-12-30 08:00",
+          "nav": 9873.7122
         }
       ]
     },
