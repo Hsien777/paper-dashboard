@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-31 08:30",
+  "generated_at_taipei": "2026-12-31 12:19",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1183,17 +1183,17 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9937.0355,
+      "nav": 9931.6522,
       "starting_nav": 10000,
-      "position_count": 10,
-      "daily_pnl": 46.1135,
-      "cumulative_pnl": -62.9645,
+      "position_count": 11,
+      "daily_pnl": 40.7302,
+      "cumulative_pnl": -68.3478,
       "status": "持倉中",
       "as_of_date": "2026-12-31",
-      "updated_at_taipei": "2026-12-31 08:24",
-      "drawdown_pct": 1.6654,
+      "updated_at_taipei": "2026-12-31 12:18",
+      "drawdown_pct": 1.7187,
       "max_drawdown_pct": 2.3619,
-      "today_fills_count": 1,
+      "today_fills_count": 2,
       "gate": {
         "blocked": false,
         "label": "掃描正常",
@@ -1307,6 +1307,17 @@
           "price": null,
           "unrealized": null,
           "stop": 4.63665143,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "ETH",
+          "side": "多",
+          "qty": null,
+          "cost": 1643.1,
+          "price": null,
+          "unrealized": null,
+          "stop": 1580.2345382,
           "take": null,
           "risk_pct": 0.25
         }
@@ -1938,6 +1949,15 @@
           "symbol": "UNI",
           "side": "買",
           "price": 4.913,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
+        },
+        {
+          "time_taipei": "2026-12-31 12:00:00",
+          "symbol": "ETH",
+          "side": "買",
+          "price": 1643.1,
           "realized": null,
           "realized_unit": null,
           "kind": "開倉"
@@ -2703,6 +2723,10 @@
         {
           "t": "2026-12-31 08:00",
           "nav": 9937.0355
+        },
+        {
+          "t": "2026-12-31 12:00",
+          "nav": 9931.6522
         }
       ]
     },
