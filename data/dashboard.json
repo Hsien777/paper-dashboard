@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-31 16:31",
+  "generated_at_taipei": "2026-12-31 19:39",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -3450,21 +3450,21 @@
     "base_taiex": 38976.81,
     "starting_nav": 1000000,
     "rules": "每檔＝淨值 20%｜停利 +20%｜停損 −5%｜同時最多 2 檔｜主帳 NT$1,000,000",
-    "as_of_date": "2026-12-30",
-    "updated_at_taipei": "2026-12-30 19:40",
+    "as_of_date": "2026-12-31",
+    "updated_at_taipei": "2026-12-31 19:39",
     "filter": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "state": "開",
-      "taiex_close": 39075.91,
-      "taiex_ma20": 38618.54,
-      "gap_pct": 1.18,
+      "taiex_close": 38835.27,
+      "taiex_ma20": 38497.7,
+      "gap_pct": 0.88,
       "detail": "加權收盤在 20 日均線之上，主帳可開新單"
     },
     "main": {
       "id": "main",
       "name": "主帳（有濾網）",
-      "nav": 997427,
-      "cumulative_pct": -0.26,
+      "nav": 995853,
+      "cumulative_pct": -0.41,
       "cash": 599540.35,
       "position_count": 2,
       "positions": [
@@ -3476,10 +3476,10 @@
           "entry_date": "2026-12-29",
           "entry": 127,
           "shares": 1574,
-          "last": 126,
+          "last": 125,
           "stop": 120.65,
           "take": 152.4,
-          "hold_days": 1
+          "hold_days": 2
         },
         {
           "code": "3045",
@@ -3492,15 +3492,15 @@
           "last": 129,
           "stop": 122.55,
           "take": 154.8,
-          "hold_days": 0
+          "hold_days": 1
         }
       ]
     },
     "shadow": {
       "id": "shadow",
       "name": "影子帳（不看濾網）",
-      "nav": 963831,
-      "cumulative_pct": -3.62,
+      "nav": 962314,
+      "cumulative_pct": -3.77,
       "cash": 579834.24,
       "position_count": 2,
       "positions": [
@@ -3512,10 +3512,10 @@
           "entry_date": "2026-12-29",
           "entry": 127,
           "shares": 1517,
-          "last": 126,
+          "last": 125,
           "stop": 120.65,
           "take": 152.4,
-          "hold_days": 1
+          "hold_days": 2
         },
         {
           "code": "3045",
@@ -3528,7 +3528,7 @@
           "last": 129,
           "stop": 122.55,
           "take": 154.8,
-          "hold_days": 0
+          "hold_days": 1
         }
       ]
     },
@@ -3692,6 +3692,16 @@
         "shadow_pct": -3.62,
         "taiex_close": 39075.91,
         "taiex_pct": 0.25
+      },
+      {
+        "t": "2026-12-31",
+        "filter": "開",
+        "main_nav": 995853,
+        "main_pct": -0.41,
+        "shadow_nav": 962314,
+        "shadow_pct": -3.77,
+        "taiex_close": 38835.27,
+        "taiex_pct": -0.36
       }
     ],
     "trades": [
