@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2026-12-30 21:39",
+  "generated_at_taipei": "2026-12-31 08:24",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -1171,17 +1171,17 @@
       "name": "高頻組合 v2",
       "formal_name": "多策略組合 v2（M1 S2.0 + M2 慢速通道 + M3 橫斷面動能 + 同方向/群集上限）4h 前向模擬（paper）",
       "currency": "USD",
-      "nav": 9890.922,
+      "nav": 9937.0355,
       "starting_nav": 10000,
-      "position_count": 9,
-      "daily_pnl": -18.2884,
-      "cumulative_pnl": -109.078,
+      "position_count": 10,
+      "daily_pnl": 46.1135,
+      "cumulative_pnl": -62.9645,
       "status": "持倉中",
-      "as_of_date": "2026-12-30",
-      "updated_at_taipei": "2026-12-30 20:16",
-      "drawdown_pct": 2.1217,
+      "as_of_date": "2026-12-31",
+      "updated_at_taipei": "2026-12-31 08:24",
+      "drawdown_pct": 1.6654,
       "max_drawdown_pct": 2.3619,
-      "today_fills_count": 4,
+      "today_fills_count": 1,
       "gate": {
         "blocked": false,
         "label": "掃描正常",
@@ -1284,6 +1284,17 @@
           "price": null,
           "unrealized": null,
           "stop": 800.26190122,
+          "take": null,
+          "risk_pct": 0.25
+        },
+        {
+          "symbol": "UNI",
+          "side": "多",
+          "qty": null,
+          "cost": 4.913,
+          "price": null,
+          "unrealized": null,
+          "stop": 4.63665143,
           "take": null,
           "risk_pct": 0.25
         }
@@ -1909,6 +1920,15 @@
           "realized": 0.312769,
           "realized_unit": "R",
           "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-31 08:00:00",
+          "symbol": "UNI",
+          "side": "買",
+          "price": 4.913,
+          "realized": null,
+          "realized_unit": null,
+          "kind": "開倉"
         }
       ],
       "nav_series": [
@@ -2659,6 +2679,18 @@
         {
           "t": "2026-12-30 20:00",
           "nav": 9890.922
+        },
+        {
+          "t": "2026-12-31 00:00",
+          "nav": 9912.0643
+        },
+        {
+          "t": "2026-12-31 04:00",
+          "nav": 9931.3188
+        },
+        {
+          "t": "2026-12-31 08:00",
+          "nav": 9937.0355
         }
       ]
     },
