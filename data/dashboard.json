@@ -1,5 +1,5 @@
 {
-  "generated_at_taipei": "2027-01-01 08:58",
+  "generated_at_taipei": "2027-01-01 09:39",
   "timezone": "Asia/Taipei",
   "disclaimer": "模擬盤，非真實資金",
   "systems": [
@@ -2777,25 +2777,25 @@
       "name": "海龜 幣圈 C",
       "formal_name": "海龜 C 版（USDT 永續，多空）",
       "currency": "USD",
-      "nav": 95613.80942953224,
+      "nav": 96323.51680045288,
       "starting_nav": 100000,
-      "cash": 95501.78163420834,
-      "daily_pnl": -480.8596,
-      "cumulative_pnl": -4386.19057046776,
-      "position_count": 5,
+      "cash": 95658.74145464775,
+      "daily_pnl": 709.7074,
+      "cumulative_pnl": -3676.48319954712,
+      "position_count": 4,
       "status": "持倉中",
-      "as_of_date": "2026-12-29",
-      "updated_at_taipei": "2027-01-01 08:57",
+      "as_of_date": "2026-12-30",
+      "updated_at_taipei": "2027-01-01 09:09",
       "max_drawdown_pct": null,
-      "today_fills_count": 0,
-      "trade_count": 6,
+      "today_fills_count": 1,
+      "trade_count": 7,
       "trade_target": 30,
       "money_decimals": 2,
       "time_axis": "date",
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto 執行錯誤：RuntimeError https://fapi3.binance.com/fapi/v1/exchangeInfo HTTP 202 （帳本維持上次狀態）；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 inf%（不改動已存資料）；TAIEX 改用證交所官方資料補上 2026-12-31（Yahoo 尚未提供）；傳統組 TAIEX 2026-12-25 證交所確認休市，該日不交易 TAIEX；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "2027-01 幣圈名單尚未建立，只處理已有名單的日期: data.binance.vision 尚無 2026-12-31 的日 K，未建立 2027-01 名單；下次執行再試；1000PEPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；1000PEPEUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；1000PEPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；AKEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；AKEUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；AKEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BNBUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；BNBUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；BNBUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BTCUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；BTCUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；BTCUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；DOGEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；DOGEUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；DOGEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ETHUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；ETHUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；ETHUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；EVAAUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；EVAAUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；EVAAUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；HYPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；HYPEUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；HYPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；NEARUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；NEARUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；NEARUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；SOLUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；SOLUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；SOLUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；XRPUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；XRPUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；XRPUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ZECUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；ZECUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；ZECUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；傳統組 TAIEX 2026-12-25 證交所確認休市，該日不交易 TAIEX；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
@@ -2803,19 +2803,9 @@
           "side": null,
           "qty": 121.61086,
           "cost": 0.4027985,
-          "price": 0.4164,
+          "price": 0.4206,
           "unrealized": null,
           "stop": 8.6257485,
-          "take": null
-        },
-        {
-          "symbol": "NEARUSDT",
-          "side": null,
-          "qty": 1544.4015,
-          "cost": 2.544727,
-          "price": 2.28,
-          "unrealized": null,
-          "stop": 3.192227,
           "take": null
         },
         {
@@ -2823,7 +2813,7 @@
           "side": null,
           "qty": 103.67651,
           "cost": 68.403184,
-          "price": 64.799,
+          "price": 66.197,
           "unrealized": null,
           "stop": 58.941084,
           "take": null
@@ -2833,7 +2823,7 @@
           "side": null,
           "qty": 3873174.1,
           "cost": 0.0003748125,
-          "price": 0.0003881,
+          "price": 0.0003652,
           "unrealized": null,
           "stop": 0.0006280925,
           "take": null
@@ -2843,7 +2833,7 @@
           "side": null,
           "qty": 6.6660656,
           "cost": 845.55256,
-          "price": 865.05,
+          "price": 974.33,
           "unrealized": null,
           "stop": 701.39756,
           "take": null
@@ -2901,6 +2891,15 @@
           "side": null,
           "price": 0.0036930526,
           "realized": -250.78525,
+          "realized_unit": "USD",
+          "kind": "平倉"
+        },
+        {
+          "time_taipei": "2026-12-30",
+          "symbol": "NEARUSDT",
+          "side": null,
+          "price": 2.443221,
+          "realized": 170.4678,
           "realized_unit": "USD",
           "kind": "平倉"
         }
@@ -3005,6 +3004,10 @@
         {
           "t": "2026-12-29",
           "nav": 95613.8094
+        },
+        {
+          "t": "2026-12-30",
+          "nav": 96323.5168
         }
       ],
       "buy_and_hold": {
@@ -3109,6 +3112,10 @@
           {
             "t": "2026-12-29",
             "nav": 105668.1943
+          },
+          {
+            "t": "2026-12-30",
+            "nav": 109906.3657
           }
         ]
       }
@@ -3126,7 +3133,7 @@
       "position_count": 3,
       "status": "持倉中",
       "as_of_date": "2026-12-31",
-      "updated_at_taipei": "2027-01-01 08:57",
+      "updated_at_taipei": "2027-01-01 09:09",
       "max_drawdown_pct": null,
       "today_fills_count": 0,
       "trade_count": 0,
@@ -3136,7 +3143,7 @@
       "gate": {
         "blocked": true,
         "label": "執行有警示",
-        "detail": "crypto 執行錯誤：RuntimeError https://fapi3.binance.com/fapi/v1/exchangeInfo HTTP 202 （帳本維持上次狀態）；XAUUSD_GCfut 已存 K 棒與 Yahoo 重抓值相差 inf%（不改動已存資料）；TAIEX 改用證交所官方資料補上 2026-12-31（Yahoo 尚未提供）；傳統組 TAIEX 2026-12-25 證交所確認休市，該日不交易 TAIEX；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
+        "detail": "2027-01 幣圈名單尚未建立，只處理已有名單的日期: data.binance.vision 尚無 2026-12-31 的日 K，未建立 2027-01 名單；下次執行再試；1000PEPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；1000PEPEUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；1000PEPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；AKEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；AKEUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；AKEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BNBUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；BNBUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；BNBUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；BTCUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；BTCUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；BTCUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；DOGEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；DOGEUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；DOGEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ETHUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；ETHUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；ETHUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；EVAAUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；EVAAUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；EVAAUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；HYPEUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；HYPEUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；HYPEUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；NEARUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；NEARUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；NEARUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；SOLUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；SOLUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；SOLUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；XRPUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；XRPUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；XRPUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；ZECUSDT fapi 無法連線，改用 data.binance.vision 補上 2026-12-30 日 K；ZECUSDT data.binance.vision 尚無 ['2026-12-31'] 的日 K（未發布），不補、不推估；ZECUSDT 資金費率 fapi 無法連線，改用 www.binance.com/fapi/v1/fundingRate；傳統組 TAIEX 2026-12-25 證交所確認休市，該日不交易 TAIEX；⚠️ 資料檢查（僅提示，不改規則）：crypto EVAAUSDT 的 N（4.111）是進場價（0.4028）的 1021%，停損 8.626 離進場價很遠；已核對過是真實的極端行情（K 棒正確），依定案規則運作，詳見 ledger/CORRECTION-NOTES.md"
       },
       "positions": [
         {
